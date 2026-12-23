@@ -42,7 +42,7 @@ body.mapfull .panel{max-height:calc(100vh - 190px);overflow:auto;scrollbar-width
 </style>
 <div id="bgfix" aria-hidden="true"></div><div id="veil" aria-hidden="true"></div>
 <div id="wrap">
-<header class="top"><h1 class="logo">Time <span>Weaver</span></h1><div id="hud"></div><button class="ghost sm" id="pbtn" data-act="go:perfil">Perfil</button></header><div id="hudbar"></div>
+<header class="top"><h1 class="logo">Time <span>Weaver</span></h1><div id="hud"></div><div class="tbs"><button class="ghost sm" id="lbtn" data-act="lang" aria-label="Idioma"><b data-l="es">ES</b><b data-l="en">EN</b></button><button class="ghost sm" id="pbtn" data-act="go:perfil">Perfil</button></div></header><div id="hudbar"></div>
 <style>
 .home{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
 @media(max-width:780px){.home{grid-template-columns:minmax(0,1fr)}}
@@ -142,11 +142,11 @@ body.mapfull .panel{max-height:calc(100vh - 190px);overflow:auto;scrollbar-width
 .u.leg .spr{animation:bob 2.4s ease-in-out infinite,legglow 1.6s ease-in-out infinite}@keyframes legglow{50%{filter:drop-shadow(0 0 10px #ffd23f) drop-shadow(0 0 4px #ff2fa0)}}.u.leg .spr{filter:drop-shadow(0 0 6px #ffd23f)}
 .legc{background:linear-gradient(135deg,#ff2fa022,#ffd23f18 60%,#ffffff08)}.legf{animation:legglow 1.6s ease-in-out infinite}.evt{color:#00e5ff;font-weight:900;text-shadow:0 0 6px #00e5ff88}.fuse{border-color:#00e5ff!important;box-shadow:0 0 14px #00e5ff44}.evw{position:relative;display:block}.evw>svg:not(.evb):not(.evo){position:relative;z-index:1}.evw .evb,.evw .evo{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.evw .evo{z-index:2}.evw.ev1>svg{filter:drop-shadow(0 0 3px var(--ec))}.evw.ev2>svg{filter:drop-shadow(0 0 6px var(--ec))}.evs{transform-origin:32px 36px;animation:cspin 4s linear infinite}.ev2 .evs{animation-duration:2.6s}.flv{color:#ffd23f;font-weight:900;font-size:.85em}.clone{position:absolute;right:4%;bottom:6%;width:clamp(44px,8vw,72px);opacity:.5;filter:brightness(.35) drop-shadow(0 0 8px #b026ff);pointer-events:none;z-index:3}.mg{animation:mgp 1.1s ease-in-out infinite}.mg2{animation:mgp 1.1s ease-in-out -.55s infinite}@keyframes mgp{50%{opacity:.35;transform:translateY(-1.5px)}}.ver{position:fixed;right:10px;bottom:8px;font-size:11px;color:#9fe8ff;opacity:.55;pointer-events:none;z-index:60;font-weight:600;letter-spacing:.03em}.pnote{border:1px solid #ffffff1a;border-radius:14px;padding:10px 16px;margin:10px 0;background:#ffffff08}.pnote.cur{border-color:#ffd23f88;box-shadow:0 0 14px #ffd23f22}.pnote h3{margin:4px 0}.pnote ul{margin:6px 0 4px;padding-left:20px}.pnote li{margin:3px 0}.lore{margin:4px 0;color:#c38bff;font-style:italic;text-shadow:0 0 8px #b026ff55}.lore.ente{color:#e3c9ff}.node.whs::after{content:'';position:absolute;top:-9px;right:-9px;width:18px;height:18px;border-radius:50%;background:#2a0f3a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c9ff' stroke-width='2.4'%3E%3Cpath d='M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='2.5'/%3E%3C/svg%3E") center/13px no-repeat;border:1px solid #c38bff;box-shadow:0 0 8px #b026ff}.bank{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;padding:10px 14px;border:1px solid #ffffff1a;border-radius:12px;background:#ffffff08;margin:8px 0}.hog{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.hb{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:14px;border:1px solid #ffffff1a;background:#ffffff06;opacity:.75}.hb.built{opacity:1;border-color:#39ff9c88;box-shadow:0 0 14px #39ff9c22}.hb>div{display:flex;flex-direction:column;gap:4px}.hic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#0c2433;color:#9fe8ff}.hb.built .hic{color:#39ff9c;box-shadow:0 0 10px #39ff9c55}.hic svg{width:26px;height:26px}.trait{color:#ffd27a;font-weight:700}.eggfx{display:flex;align-items:center;gap:14px;margin:8px 0}.eggbox{width:64px;height:64px;flex:none;display:block}.eggbox svg{width:100%;height:100%}.eggsw{animation:eggsw 2.2s ease-in-out infinite;transform-origin:50% 20%;filter:drop-shadow(0 0 10px #ffd23f88)}@keyframes eggsw{0%,100%{transform:translateY(0) rotate(-9deg)}25%{transform:translateY(-6px) rotate(0)}50%{transform:translateY(0) rotate(9deg)}75%{transform:translateY(-6px) rotate(0)}}.eggfly{position:absolute;width:80px;height:80px;z-index:7;pointer-events:none;filter:drop-shadow(0 0 12px #ffd23f)}.eggfly svg{width:100%;height:100%}
 .evb{display:flex;align-items:center;gap:8px;color:var(--c);border:1px solid var(--c);border-radius:12px;padding:6px 12px;background:#0006;box-shadow:0 0 14px color-mix(in srgb,var(--c) 30%,transparent)}.evi{flex:none;width:18px;height:18px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}.evi.eclipse{background:#0b0614;box-shadow:0 0 0 2px var(--c),0 0 12px var(--c)}.evi.neblina{background:linear-gradient(#c9d0ff 0 20%,transparent 20% 40%,#c9d0ff 40% 60%,transparent 60% 80%,#c9d0ff 80%);border-radius:4px}.evi.estrellas{clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
-.web.ev-sangre::before,.web.ev-eclipse::before,.web.ev-llena::before,.web.ev-estrellas::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:0}
-.web.ev-sangre::before{background:radial-gradient(circle at 50% 50%,#ff1a1a1c,#6a000055 70%)}.web.ev-sangre .core{box-shadow:0 0 30px #ff2a2a}
-.web.ev-eclipse::before{background:radial-gradient(circle at 50% 50%,#00000000 20%,#14002acc 75%)}
-.web.ev-llena::before{background:radial-gradient(circle at 50% 50%,#fff6d01f,#ffd27a10 60%,transparent)}
-.web.ev-estrellas::before{background-image:radial-gradient(2px 2px at 10% 20%,#fff,transparent),radial-gradient(2px 2px at 30% 70%,#ffd23f,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff,transparent),radial-gradient(2px 2px at 75% 45%,#ffd23f,transparent),radial-gradient(1.5px 1.5px at 85% 80%,#fff,transparent),radial-gradient(2px 2px at 45% 90%,#fff,transparent),radial-gradient(1.5px 1.5px at 20% 50%,#ffd23f,transparent);background-size:400px 400px;animation:twk 3s ease-in-out infinite}
+#mapbox:has(.ev-sangre,.ev-eclipse,.ev-llena,.ev-estrellas)::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0}
+#mapbox:has(.ev-sangre)::before{background:radial-gradient(circle at 50% 50%,#ff1a1a1c,#6a000055 70%)}.web.ev-sangre .core{box-shadow:0 0 30px #ff2a2a}
+#mapbox:has(.ev-eclipse)::before{background:radial-gradient(circle at 50% 50%,#00000000 20%,#14002acc 75%)}
+#mapbox:has(.ev-llena)::before{background:radial-gradient(circle at 50% 50%,#fff6d01f,#ffd27a10 60%,transparent)}
+#mapbox:has(.ev-estrellas)::before{background-image:radial-gradient(2px 2px at 10% 20%,#fff,transparent),radial-gradient(2px 2px at 30% 70%,#ffd23f,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#fff,transparent),radial-gradient(2px 2px at 75% 45%,#ffd23f,transparent),radial-gradient(1.5px 1.5px at 85% 80%,#fff,transparent),radial-gradient(2px 2px at 45% 90%,#fff,transparent),radial-gradient(1.5px 1.5px at 20% 50%,#ffd23f,transparent);background-size:400px 400px;animation:twk 3s ease-in-out infinite}
 @keyframes twk{50%{opacity:.4}}
 .pw{transform-box:fill-box;transform-origin:15% 90%;animation:pwf 1.6s ease-in-out infinite}@keyframes pwf{50%{transform:rotate(-12deg) scaleY(.86)}}.pt{transform-box:fill-box;transform-origin:0% 50%;animation:ptf 2.4s ease-in-out infinite}@keyframes ptf{50%{transform:rotate(9deg)}}.ps{transform-box:fill-box;transform-origin:50% 50%;animation:psf 14s linear infinite}@keyframes psf{to{transform:rotate(360deg)}}.ptg{animation:ptgf 2.8s steps(1) infinite}@keyframes ptgf{0%,68%{opacity:0}70%,86%{opacity:1}}.prn{animation:prnf 2.2s ease-in-out infinite}@keyframes prnf{50%{opacity:.25}}.foe .bw{transform-box:fill-box;transform-origin:10% 95%;animation:bwf 1.8s ease-in-out infinite}.foe.fly .bw{animation-duration:.55s}@keyframes bwf{50%{transform:rotate(-14deg) scaleY(.8)}}
 .foe .bt{transform-box:fill-box;transform-origin:0% 80%;animation:btf 2.6s ease-in-out infinite}@keyframes btf{50%{transform:rotate(8deg)}}
@@ -246,7 +246,7 @@ body[data-sc=home] .logo{visibility:hidden}
 .node.whs::after{width:26px;height:26px;top:-14px;right:-14px;background-size:19px;border:2.5px solid var(--out);background-color:#e3c9ff;box-shadow:0 0 0 2px #fff;filter:none}
 .hudbar{border-radius:20px;padding:9px 16px;gap:16px;background:var(--p2) var(--ray)}.hpet{width:60px;height:60px;border:3px solid var(--out);background:color-mix(in srgb,var(--dc) 70%,#fff);box-shadow:0 0 0 2px #fff;overflow:visible}.hpet .stk{width:46px}.hpet .pst{width:52px}.hn b{font-size:20px;color:#fff;text-shadow:var(--ol1)}.hs b{font-weight:900}.hs .pw{color:#7ff3ff}
 body.mapfull .hudbar{background:var(--p2) var(--ray);backdrop-filter:none}body.mapfull .hint,body.mapfull .lore,body.mapfull .fogmsg{background:var(--crema);color:var(--out);border:3px solid var(--out);border-radius:12px;box-shadow:0 0 0 2px #fff;font-weight:800;backdrop-filter:none;text-shadow:none;padding:4px 12px}
-body.mapfull .panel{background:var(--p2) var(--ray);backdrop-filter:none;opacity:.8;border-radius:22px}body.mapfull .panel:hover{opacity:1;background:var(--p2) var(--ray)}body.mapfull .panel>h3:first-child:after{color:#cfe8ff}
+body.mapfull .panel{background:var(--p2) var(--ray);backdrop-filter:none;opacity:1;border-radius:22px}body.mapfull .panel:hover{background:var(--p2) var(--ray)}body.mapfull .panel>h3:first-child:after{color:#cfe8ff}
 .evb{color:var(--out)!important;border:3px solid var(--out);box-shadow:0 0 0 2px #fff}.evi{border:2px solid var(--out);box-shadow:none}.zhint,.ver{color:#fff;text-shadow:var(--ol1);opacity:.85}
 .pc{background:var(--p1);border:3px solid var(--out);border-left:10px solid var(--rc);border-radius:16px;padding:9px 9px 9px 6px;margin:0 0 11px;box-shadow:0 0 0 2px #fff,inset 30px 0 34px -20px var(--rc)!important}.pc .mini{width:70px;filter:none!important;position:relative;animation:none!important;background:none!important;border-radius:0}.pc .mini::before{content:'';position:absolute;inset:-16%;border-radius:50%;background:radial-gradient(circle,var(--rc) 0 34%,transparent 70%);opacity:.75}.pc.rar0 .mini::before{opacity:.35}.pc.rar3 .mini::before,.pc.rar4 .mini::before{animation:aura 1.8s ease-in-out infinite}@keyframes aura{50%{transform:scale(1.16);opacity:1}}
 .pc small{color:#e6dcff}.rtg{text-shadow:var(--ol1)}.pc small.rtg{font-size:13px}.ob{min-height:24px;width:26px;background:var(--p3);color:#fff;border-width:2px;box-shadow:none;border-radius:8px}.pc .ultx{background:#fff3cf;border:2.5px solid var(--out);color:var(--out)!important}.pc .ultx b{color:#b04a00}.trait{color:#ffd98a}.pc .trait{color:#ffd98a}
@@ -254,7 +254,7 @@ body.mapfull .panel{background:var(--p2) var(--ray);backdrop-filter:none;opacity
 .hpb{height:12px;border:2.5px solid var(--out);border-radius:8px;background:#6a3a5a;box-shadow:0 0 0 1.5px #fff;margin:5px 2px}.hpb i{border-radius:4px;box-shadow:none;background:linear-gradient(#a8f58a 0 45%,#43c95a 46%)}.foe .hpb i{background:linear-gradient(#ffa98a 0 45%,#f0453a 46%)}
 .enb{height:9px;border:2px solid var(--out);border-radius:7px;background:#4a3a1a;margin:3px 2px 4px}.enb i{border-radius:4px;background:linear-gradient(#fff0a0 0 45%,#ffb52a 46%)}.enb.full i{background:linear-gradient(#fff 0 45%,#ffe23f 46%);box-shadow:none}.enb.full{animation:enp .8s ease-in-out infinite;box-shadow:0 0 0 1.5px #fff}@keyframes enp{50%{box-shadow:0 0 0 4px #ffe23f}}
 /* combate */
-body{--sh:clamp(330px,min(46.9vw,100vh - 262px),780px)}body[data-sc=combat] #wrap{max-width:max(1180px,calc(var(--sh)*2.13 + 36px))}body[data-sc=map] #wrap{max-width:min(1640px,max(1180px,100vw - 48px))}.scene{height:var(--sh);border:4px solid var(--out);border-radius:26px;box-shadow:0 0 0 4px #fff,0 12px 0 4px #0d062066;background:#2a1a56;padding:0 2.6% 1.6%;margin:4px}
+body{--sh:clamp(330px,min(46.9vw,100vh - 262px),780px)}body[data-sc=combat] #wrap{max-width:max(1180px,calc(var(--sh)*2.13 + 36px))}.scene{height:var(--sh);border:4px solid var(--out);border-radius:26px;box-shadow:0 0 0 4px #fff,0 12px 0 4px #0d062066;background:#2a1a56;padding:0 2.6% 1.6%;margin:4px}
 .side{z-index:4;gap:clamp(0px,.5vw,8px)}.u{width:clamp(48px,min(9.4vw,var(--sh)*.215),168px)}.u.big{width:clamp(84px,min(16.5vw,var(--sh)*.345),270px)}.u.huge{width:clamp(110px,min(24vw,var(--sh)*.504),394px);margin-right:clamp(2px,1.8vw,24px)}.u.fly{margin-bottom:clamp(26px,min(5.4vw,var(--sh)*.1185),92px)}
 .u .spr{position:relative;width:126%;margin-left:-13%}.u.big .spr{width:112%;margin-left:-6%}.u.huge .spr{width:104%;margin-left:-2%}.u .bob{animation:none}.u.fly .bob{animation:bob 2.6s ease-in-out infinite}.u.fly .spr::before{bottom:-9%;opacity:.26;left:24%;right:20%}
 .u b{min-height:2.3em;font-size:clamp(11.5px,var(--sh)*.025,17px);font-weight:900;text-shadow:var(--ol1);color:#fff;margin-top:3px}.u small{font-size:clamp(10.5px,var(--sh)*.0222,15px);color:#fff;font-weight:800;text-shadow:var(--ol1)}.u .ri,.u b .ri{color:var(--out)}.u .ri{border-width:1.5px;width:clamp(17px,var(--sh)*.035,26px);height:clamp(17px,var(--sh)*.035,26px);border-radius:28%}.flv{color:var(--gold)}
@@ -289,9 +289,7 @@ body{--sh:clamp(330px,min(46.9vw,100vh - 262px),780px)}body[data-sc=combat] #wra
 @keyframes aB{50%{transform:scale(1.018,.982)}}@keyframes aH{50%{transform:translateY(1.3%) rotate(-1.1deg)}}@keyframes aL{0%,94%,98.5%,100%{opacity:0}95%,98%{opacity:1}}@keyframes aF{50%{transform:translateY(.8%) rotate(2.6deg)}}@keyframes aA{50%{transform:rotate(-4deg)}}@keyframes aK{50%{transform:skewX(2.6deg)}}@keyframes aT{50%{transform:rotate(5deg)}}@keyframes aO{50%{transform:translateY(-3.4%)}}@keyframes aR{50%{transform:rotate(9deg) scaleY(.88)}}@keyframes aW{50%{transform:rotate(-9deg) scaleY(.88)}}@keyframes aN{0%,100%{transform:skewX(-3deg)}50%{transform:skewX(4deg) scaleY(.97)}}@keyframes aV{50%{transform:translateX(3.4%)}}
 .bk .stk img,.pc2 .stk img,.face .stk img,.wander .stk img,.pc .stk img,.role .rfig .stk img{animation-play-state:paused}.role:hover .rfig .stk img{animation-play-state:running}
 @media(max-width:820px){.hudbar{gap:8px 12px;padding:8px 12px}
-body.mapfull .panel{position:fixed!important;left:8px!important;right:8px;top:auto!important;bottom:30px;width:auto!important;max-height:66vh;z-index:5;opacity:1;padding:8px 10px;margin:0}body.mapfull .panel>h3:first-child{cursor:pointer;margin:0 0 8px}body.mapfull .panel>h3:first-child:after{content:'  ▲ ver detalles';font-size:13px;opacity:1}body.mapfull .panel.open>h3:first-child:after{content:'  ▼ cerrar'}
-.zhint{display:none}body.mapfull .panel:not(.open){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;overflow:visible}.mapfull .panel:not(.open)>h3:first-child{grid-column:1/-1;margin:0}.mapfull .panel:not(.open)>*{display:none}.mapfull .panel:not(.open)>h3:first-child,.mapfull .panel:not(.open)>.pc{display:block}
-.mapfull .panel:not(.open) .pc{margin:0;padding:3px 5px 4px;border:3px solid var(--rc)}.mapfull .panel:not(.open) .pc .ord,.mapfull .panel:not(.open) .pc small,.mapfull .panel:not(.open) .pc b{display:none}.mapfull .panel:not(.open) .pc .mini{width:58px;margin:auto}}
+.zhint{display:none}}
 @media(max-width:620px){.top{padding:4px 0 8px}.hudbar{padding:7px 10px;gap:5px 11px;margin-bottom:10px;border-radius:16px}.hudbar .hn{display:none}.hudbar .hpet{width:46px;height:46px}.hudbar .hpet .stk{width:36px}.hudbar .hpet .pst{width:40px}.hs small{font-size:11px}.hs b{font-size:14.5px}.hudbar .ghost{min-height:36px;padding:3px 11px;font-size:13px}.crh .ri{width:20px;height:20px;margin-left:5px}.crh .ri svg{width:12px;height:12px}
 .home2 .bub{width:92px}.home2 .bub .bi{width:78px;height:78px}.home2 .bubs{gap:12px 10px}.home2 .bub b{font-size:14px}.cast .act:nth-child(n+2){display:none}.cast .act{width:98px}body{--sh:372px}.scene{padding:0 1% 2.5%;border-radius:20px}.roles{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}.role .rfig{width:104px}.role small{font-size:12px}.role b{font-size:19px}.u b{font-size:9.8px;line-height:1.08;min-height:5.7em;overflow-wrap:normal}.u b .ri,.u.foe b .ri{display:grid;margin:0 auto 2px}.stats{gap:9px}.stats div{padding:9px 2px}.stats b{font-size:24px}.stats span{font-size:12.5px}.u .spr{width:150%;margin-left:-25%}.u.big .spr{width:120%;margin-left:-10%}.u.huge .spr{width:108%;margin-left:-4%}.num{font-size:26px}.u.fly:not(.dead){margin-bottom:46px}.sts i{font-size:7.5px;padding:2px 3px;flex:none;border-width:1.5px;border-radius:6px}.sts{gap:3px;max-width:none;flex-direction:column;align-items:center}.u small{font-size:9.6px;white-space:nowrap}.side.foes:has(.u:nth-child(3)) .u b{font-size:8.7px}.scene:has(.foes .u:nth-child(4)) .u b,.scene:has(.foes .u:nth-child(4)) .u small{font-size:8.1px}.pic{width:64px}.side{gap:0}.bk .mini{width:84px}.hic{width:58px;height:58px}.scene{--hx:66px;--ob:20px}.boom{width:140px;height:140px}.orb{border-width:3px}.zone .garden{height:190px}.cbar p{font-size:14px;flex-basis:100%}}
 .u.foe .ri,.crh .ri,.mut .ri{margin-right:3px}.crh .ri{margin-left:7px}
@@ -301,9 +299,938 @@ body.mapfull .panel{position:fixed!important;left:8px!important;right:8px;top:au
 @media(min-width:1500px) and (min-height:860px){.home2 .bubs{max-width:1200px;gap:22px 22px}.home2 .bub{width:140px}.home2 .bub .bi{width:128px;height:128px}.home2 .bub b{font-size:19px}.home2 .bub small{font-size:14px}.biglogo{font-size:clamp(104px,7.2vw,150px)}}
 @media(max-height:520px) and (min-width:621px){body{--sh:clamp(262px,100vh - 74px,420px)}.top{padding:0 0 4px}body[data-sc=combat] .top,body[data-sc=map] .top{display:none}#wrap{padding-top:6px}.hudbar{padding:4px 12px;margin-bottom:8px;gap:4px 14px;border-radius:14px;flex-wrap:nowrap}.hudbar .hpet{width:38px;height:38px}.hudbar .hpet .stk{width:30px}.hudbar .hn small{display:none}.hudbar .ghost{min-height:34px;padding:2px 10px;font-size:13px}.hs small{font-size:10.5px}.hs b{font-size:14px}.crh .ri{width:19px;height:19px;margin-left:5px}.crh .ri svg{width:11px;height:11px}
 .cast{display:none}.home2{padding-top:0;gap:6px;min-height:0}.biglogo{font-size:52px}.home2 .bubs{margin-top:8px;gap:10px 12px;max-width:780px}.home2 .bub{width:92px}.home2 .bub .bi{width:80px;height:80px}.home2 .bub b{font-size:14px}.zhint{display:none}.ultban{top:6%}
-body.mapfull .panel{top:64px!important;bottom:auto!important;left:auto!important;right:8px;width:326px!important;max-height:calc(100vh - 78px)}}
+}
+body.mapfull .evb{display:flex;width:fit-content;max-width:100%;gap:9px}
+.tbs{display:flex;gap:12px;align-items:center}#lbtn{display:flex;gap:3px;padding:3px 4px}#lbtn b{padding:4px 9px;border-radius:9px;opacity:.62}html[lang=es] #lbtn b[data-l=es],html[lang=en] #lbtn b[data-l=en]{background:var(--gold);color:var(--out);opacity:1;text-shadow:none}html[lang=en] body.mapfull .panel>h3:first-child:after{content:' ⠿ drag'}@media(max-width:820px){html[lang=en] body.mapfull .panel>h3:first-child:after{content:none}}
+@media(max-width:620px){.top{flex-wrap:nowrap}.logo{font-size:clamp(19px,5.7vw,26px)}.tbs{gap:9px;margin-left:auto;min-width:0}#lbtn{flex:none;padding:3px;min-height:36px}#lbtn b{padding:4px 7px;font-size:12px}#pbtn{min-height:36px;padding:4px 9px;font-size:12.5px;max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+/* HUD del mapa en una burbuja */
+body.mapfull .top{display:none}body.mapfull #wrap{max-width:none;padding:12px 14px 0}
+.hbub{position:fixed;left:14px;top:12px;width:80px;height:80px;padding:0;border-radius:50%;border:4px solid var(--out);background:var(--dc) radial-gradient(#ffffff38 26%,transparent 28%) 0 0/16px 16px;box-shadow:0 0 0 4px #fff,0 8px 0 3px #0d062059;z-index:8;display:grid;place-items:center;cursor:pointer;transition:transform .16s cubic-bezier(.3,1.6,.5,1);touch-action:manipulation}.hbub:active{transform:scale(.9)}@media(hover:hover){.btn,.ghost,.tab,button.card,.role{position:relative}.btn:hover::after,.ghost:hover::after,.tab:hover::after,button.card:hover::after,.role:hover::after{content:'';position:absolute;inset:-10px -6px;z-index:-1}}
+@media(hover:hover){.hbub:hover{transform:rotate(-5deg) scale(1.05)}.hbub:active{transform:scale(.92)}}
+.hbub>.stk{width:62px}.hbub>.pst{width:72px}.hbub>.pst>.stk{width:100%}.hbub>.uic{width:58px}
+.hbx{position:absolute;right:-9px;bottom:-7px;width:32px;height:32px;border-radius:50%;background:var(--crema) linear-gradient(var(--out) 0 0) 50% 9px/14px 3px no-repeat;border:3px solid var(--out);box-shadow:0 0 0 2.5px #fff}.hbx::before,.hbx::after{content:'';position:absolute;left:6px;width:14px;height:3px;border-radius:2px;background:var(--out);transition:transform .18s}.hbx{background-position:50% 6px}.hbx::before{top:11.5px}.hbx::after{top:17px}
+.hudon:not(.hudcl) .hbx{background-color:#ff8a5a;background-size:0 0}.hudon:not(.hudcl) .hbx::before{transform:translateY(0) rotate(45deg)}.hudon:not(.hudcl) .hbx::after{transform:translateY(-5.5px) rotate(-45deg)}
+.hbub.new::after{content:'!';position:absolute;left:-6px;top:-3px;width:30px;height:30px;border-radius:50%;background:var(--gold);border:3px solid var(--out);box-shadow:0 0 0 2.5px #fff;color:var(--out);font:900 18px/24px var(--txt,Nunito),sans-serif;text-align:center;animation:hbn 1.1s ease-in-out infinite}@keyframes hbn{50%{transform:translateY(-4px) scale(1.1)}}
+body.mapfull:not(.hudon) .hudbar,body.mapfull:not(.hudon) .panel,body.mapfull:not(.hudon) .mapwrap>div>*:not(#mapbox),body.mapfull:not(.hudon) .zhint{display:none!important}
+body.mapfull .hudbar{width:fit-content;max-width:100%;min-height:80px;padding:9px 18px 9px 100px;gap:8px 18px;margin-bottom:12px;border-radius:44px 26px 26px 44px;z-index:6}body.mapfull .hudbar .hn{flex:0 1 auto}
+.hudan .hudbar{animation:hudin .34s cubic-bezier(.2,1.2,.4,1)}.hudan .panel{animation:panin .34s cubic-bezier(.2,1.2,.4,1)}.hudan .mapwrap>div>*:not(#mapbox){animation:panin .3s ease-out}.hudcl .hudbar{animation:hudin .17s ease-in reverse forwards}.hudcl .panel,.hudcl .mapwrap>div>*:not(#mapbox){animation:panin .17s ease-in reverse forwards}
+@keyframes hudin{from{clip-path:inset(-8px 96% -20px -8px round 44px);opacity:.3}to{clip-path:inset(-8px -8px -20px -8px round 44px);opacity:1}}@keyframes panin{from{transform:translateY(-18px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:820px){body.mapfull #wrap{padding:10px 10px 0}.hbub{left:12px;top:12px;width:66px;height:66px}.hbub>.stk{width:51px}.hbub>.pst{width:58px}.hbub>.uic{width:48px}.hbx{width:28px;height:28px;right:-8px;bottom:-6px;background-position:50% 4px}.hbx::before,.hbx::after{left:4px}.hbx::before{top:9.5px}.hbx::after{top:15px}
+body.mapfull .hudbar{width:100%;min-height:72px;padding:8px 12px 10px 84px;border-radius:38px 20px 20px 24px;gap:5px 12px;margin-bottom:8px}body.mapfull .hint{font-size:14px;margin-bottom:8px}body.mapfull .mapwrap{gap:4px}body.mapfull .panel{padding:10px 12px}body.mapfull .panel>h3:first-child{cursor:default}body.mapfull .panel>h3:first-child:after{content:none}}
+@media(max-height:520px) and (min-width:621px){.hbub{left:12px;top:8px;width:58px;height:58px}.hbub>.stk{width:44px}.hbub>.pst{width:50px}.hbx{width:26px;height:26px;background-position:50% 3px}.hbx::before,.hbx::after{left:3px}.hbx::before{top:8.5px}.hbx::after{top:14px}body.mapfull #wrap{padding:8px 10px 0}body.mapfull .hudbar{min-height:58px;padding:4px 14px 4px 76px;flex-wrap:nowrap}body.mapfull .mapwrap{grid-template-columns:minmax(0,1fr) 320px}}
 </style>
 <script>{
+/* ===== Idiomas =====
+   El juego está escrito en español. En inglés, cada texto se traduce al entrar en pantalla con esta lista:
+   una línea por texto, "español|inglés". # = un número, {} = otra frase o nombre que también se traduce, {=} = texto del jugador (se deja igual).
+   Si agregas un texto nuevo al juego, agrega aquí su línea. TX.miss junta lo que falte. */
+const TXT_EN=`Bajo {} · {=} ({})|Under {} · {=} ({})
+{} Humano: +# de daño|{} Human: +# damage
+{} Elfo: +#% daño mágico|{} Elf: +#% magic damage
+{} Enano: +#% vida|{} Dwarf: +#% HP
+{} Orco: +#% daño físico|{} Orc: +#% physical damage
+Versión actual: v#|Current version: v#
+{} maldice a {} (x#): pega menos y recibe más daño.|{} curses {} (x#): it hits softer and takes more damage.
+{} cura a todo el grupo y deja regeneración.|{} heals the whole party and leaves regeneration.
+{} usa Tiro certero: crítico asegurado.|{} uses Sure Shot: guaranteed critical.
+Débil #|Weak #
+Escudo #|Shield #
+Lento #|Slowed #
+ahogo|drowning
+desgaste|attrition
+veneno x#|poison x#
+quemadura x#|burn x#
+sangrado x#|bleeding x#
+maldición x#|curse x#
+ahogo x#|drowning x#
+desgaste x#|attrition x#
+Quedaste en el puesto №# de los récords con # puntos.|You placed №# in the records with # points.
+¡Nuevo récord! Quedaste en el puesto №# de los récords con # puntos.|New record! You placed №# in the records with # points.
+El altar acepta tu sangre y te entrega una runa.|The altar accepts your blood and grants you a rune.
+vida|life
+Cuesta # {}|Costs # {}
+¿?|?
+Tanque|Tank
+Guerrero|Warrior
+Maga|Mage
+Arquera|Archer
+Chamán|Shaman
+Asesina|Assassin
+Bardo|Bard
+Hechicera|Witch
+Humano|Human
+Humana|Human
+Enano|Dwarf
+Enana|Dwarf
+Orco|Orc
+Orca|Orc
+Elfo|Elf
+Elfa|Elf
+Agua|Water
+Tierra|Earth
+Fuego|Fire
+Planta|Plant
+agua|water
+tierra|earth
+fuego|fire
+planta|plant
+Titán|Titan
+Silvano|Silvan
+Okeano|Okeanos
+Monolito|Monolith
+Secuoya|Sequoia
+Fénix|Phoenix
+Monzón|Monsoon
+Obsidiana|Obsidian
+Niebla|Mist
+Ceniza|Cinder
+Basalto|Basalt
+Sirena|Siren
+Coloso|Colossus
+Druida|Druid
+Vorágine|Maelstrom
+Gea|Gaia
+Mandrágora|Mandrake
+Ciudadela|Citadel
+Lira|Lyra
+Cénit|Zenith
+Tótem|Totem
+Oda|Ode
+Sinfonía|Symphony
+Maldita|Hexed
+Trovador|Troubadour
+Juglar del Tiempo|Time Minstrel
+Bruja Mayor|High Witch
+Tejedora de Maldiciones|Curse Weaver
+Paladín|Paladin
+Campeón del Tiempo|Champion of Time
+Guardián|Guardian
+Bastión Eterno|Eternal Bastion
+Archimaga|Archmage
+Tejedora Arcana|Arcane Weaver
+Francotiradora|Sharpshooter
+Cazadora de Estrellas|Star Hunter
+Gran Chamán|Grand Shaman
+Espíritu Ancestral|Ancestral Spirit
+Sombra|Shadow
+Filo del Tiempo|Blade of Time
+Común|Common
+Raro|Rare
+Rara|Rare
+Épico|Epic
+Épica|Epic
+Mítico|Mythic
+Mítica|Mythic
+Legendario|Legendary
+Legendaria|Legendary
++# de ataque|+# attack
++# de defensa|+# defense
++# de velocidad|+# speed
++#% de vida|+#% HP
++#% de vida máxima|+#% max HP
++# de ataque o magia|+# attack or magic
+empieza cada combate con # de energía de ultimate|starts each fight with # ultimate energy
++#% de golpe crítico|+#% crit chance
+Golpe físico sólido.|Solid physical hits.
+Lanza orbes mágicos.|Hurls magic orbs.
+Atrae los golpes enemigos.|Draws enemy attacks.
+Daño físico alto.|High physical damage.
+Cura a quien esté bajo #% de vida; si nadie lo necesita, ataca.|Heals anyone below #% HP; if nobody needs it, attacks.
+Muy rápida. #% de crítico que pega el doble. Va por el enemigo más frágil.|Very fast. #% chance to crit for double damage. Goes for the frailest enemy.
+Apoyo: pone escudos al grupo y canta para subir su daño.|Support: shields the party and sings to boost its damage.
+Maldice enemigos, hasta x#: pegan menos y reciben más daño.|Curses enemies, up to x#: they hit softer and take more damage.
+Humano: +# de daño|Human: +# damage
+Elfo: +#% daño mágico|Elf: +#% magic damage
+Enano: +#% vida|Dwarf: +#% HP
+Orco: +#% daño físico|Orc: +#% physical damage
+físico|physical
+mágico|magic
+física|physical
+mágica|magic
+Muñeca vudú|Voodoo Doll
+Muñeca de paja de la Tejedora de Maldiciones. Todo el daño y los efectos que recibe los sufren los demás enemigos.|The Curse Weaver's straw doll. All the damage and effects it takes are also suffered by the other enemies.
+Medusa errante|Drifting Jellyfish
+Frágil ante el acero.|Fragile against steel.
+Cangrejo coraza|Armored Crab
+Su caparazón para el acero; la magia lo atraviesa.|Its shell stops steel; magic goes right through.
+Anguila voltaica|Volt Eel
+Absorbe la magia; el acero la corta.|Absorbs magic; steel cuts it.
+Kraken joven|Young Kraken
+Tentáculos|Tentacles
+Miniboss del piso #.|Miniboss of floor #.
+Leviatán de la marea|Tide Leviathan
+Ola de marea|Tidal wave
+Jefe. Ola de marea, remolino que aturde, bruma que debilita y mordida abisal.|Boss. Tidal wave, a stunning whirlpool, a weakening mist and an abyssal bite.
+Duende ladrón|Thief Goblin
+Rápido pero frágil ante el acero.|Fast but fragile against steel.
+Lobo gris|Gray Wolf
+El fuego mágico lo espanta.|Magic fire scares it off.
+Limo de musgo|Moss Slime
+El acero rebota en su cuerpo blando; la magia lo seca.|Steel bounces off its soft body; magic dries it out.
+Troll del puente|Bridge Troll
+Pisotón|Stomp
+Miniboss. Piel gruesa, mente débil.|Miniboss. Thick skin, weak mind.
+Rey Goblin|Goblin King
+Jefe. Grita, aturde, hace sangrar a todos, lanza andanadas de lanzas y ejecuta al más débil.|Boss. Shouts, stuns, makes everyone bleed, launches spear volleys and executes the weakest.
+Murciélago de ceniza|Ash Bat
+Gólem de lava|Lava Golem
+Roca ardiente: el acero no lo marca, la magia lo enfría.|Burning rock: steel can't scratch it, magic cools it down.
+Salamandra|Salamander
+Se come la magia; el acero la corta.|Eats magic; steel cuts it.
+Escorpión de brasa|Ember Scorpion
+Cola de brasa|Ember tail
+Miniboss. Su coraza cede ante la magia.|Miniboss. Its armor gives way to magic.
+Jabalí Colmillo|Tusk Boar
+Estampida|Stampede
+Miniboss. Muerde y se cura con tu sangre.|Miniboss. Bites and heals with your blood.
+Árbol Gruñón|Grumpy Tree
+Lluvia de bellotas|Acorn rain
+Miniboss. Lento, pero se regenera.|Miniboss. Slow, but it regenerates.
+Capitán Duende|Goblin Captain
+Bombas de humo|Smoke bombs
+Miniboss. Se cubre con un escudo robado.|Miniboss. Hides behind a stolen shield.
+Lobo Alfa|Alpha Wolf
+Aullido|Howl
+Miniboss. Sus mordidas envenenan.|Miniboss. Its bites are poisonous.
+Tiburón Martillo|Hammerhead Shark
+Remolino|Whirlpool
+Miniboss. Huele la sangre.|Miniboss. Smells blood.
+Medusa Reina|Queen Jellyfish
+Descarga|Shock
+Miniboss. Su toque envenena a todos.|Miniboss. Its touch poisons everyone.
+Cangrejo Titán|Titan Crab
+Tenazas|Pincers
+Miniboss. Su caparazón se endurece.|Miniboss. Its shell keeps hardening.
+Sirena Abisal|Abyssal Siren
+Canto hiriente|Piercing song
+Miniboss. Su canto la sana.|Miniboss. Her song heals her.
+Gólem Ígneo|Igneous Golem
+Erupción|Eruption
+Miniboss. Roca sobre roca.|Miniboss. Rock upon rock.
+Murciélago Vampiro|Vampire Bat
+Enjambre|Swarm
+Miniboss. Bebe vida.|Miniboss. Drinks life.
+Salamandra Gigante|Giant Salamander
+Llamarada|Flare
+Miniboss. Muerde al más débil.|Miniboss. Bites the weakest.
+Wyrm de Ceniza|Ash Wyrm
+Aliento de ceniza|Ash breath
+Miniboss. Se alimenta de brasas.|Miniboss. Feeds on embers.
+Calavera Mayor|Elder Skeleton
+Danza macabra|Danse macabre
+Miniboss. Golpea al más débil.|Miniboss. Strikes the weakest.
+Xolo Guardián|Guardian Xolo
+Aullido de ánimas|Howl of souls
+Miniboss. Protege la entrada.|Miniboss. Guards the entrance.
+Lamento|Wail
+Miniboss. Su llanto envenena.|Miniboss. Her weeping poisons.
+Alebrije Salvaje|Wild Alebrije
+Colores salvajes|Wild colors
+Miniboss. Roba vida.|Miniboss. Steals life.
+Araña del Tiempo|Time Spider
+Jefe final. Tejió la telaraña que recorres. Cambia de elemento cada # turnos, invoca crías, aturde y rebobina el tiempo.|Final boss. She wove the web you walk on. Changes element every # turns, summons spiderlings, stuns and rewinds time.
+Cría temporal|Time Spiderling
+Cría de la Araña del Tiempo.|Offspring of the Time Spider.
+Señor del Mictlán|Lord of Mictlan
+Viento de ánimas|Wind of souls
+Jefe. Viento de ánimas, mirada que aturde, frío que debilita y cosecha.|Boss. Wind of souls, a stunning gaze, a weakening chill and a harvest.
+Ánima errante|Wandering Soul
+El acero la atraviesa sin tocarla; la magia sí la alcanza.|Steel passes right through it; magic does reach it.
+Xolo de sombra|Shadow Xolo
+Rápido, pero el acero lo dispersa.|Fast, but steel scatters it.
+Calavera danzante|Dancing Skeleton
+Baila entre los golpes; sus huesos ceden al acero.|Dances between blows; its bones give way to steel.
+Cempasúchil feroz|Fierce Marigold
+Polen ardiente|Burning pollen
+Miniboss. Su raíz aguanta; sus pétalos arden con magia.|Miniboss. Its roots hold; its petals burn with magic.
+Dragón de magma|Magma Dragon
+Aliento de magma|Magma breath
+Jefe. Aliento de fuego que quema a todos, coletazo que aturde, rugido y garra de magma.|Boss. Fire breath that burns everyone, a stunning tail swipe, a roar and a magma claw.
+Praderas del castillo|Castle Meadows
+Saliste del pueblo. Duendes, lobos y un troll bajo el puente.|You left the village. Goblins, wolves and a troll under the bridge.
+Arrecife hundido|Sunken Reef
+Un sendero que baja hacia la costa. Huele a sal y se oyen olas.|A trail heading down to the coast. It smells of salt and you hear waves.
+Medusas, cangrejos y el Leviatán.|Jellyfish, crabs and the Leviathan.
+Valle de las Ánimas|Valley of Souls
+Un sendero de flores naranjas que brillan en la oscuridad. A lo lejos se oye música.|A trail of orange flowers glowing in the dark. Music plays in the distance.
+Ánimas, xolos de sombra y el Señor del Mictlán.|Souls, shadow xolos and the Lord of Mictlan.
+Nexo del Tiempo|Time Nexus
+Al final de los hilos late algo enorme. El tiempo se siente pegajoso.|Something huge throbs at the end of the threads. Time feels sticky.
+El centro de todo. Ahí espera la Araña del Tiempo.|The center of everything. The Time Spider waits there.
+Grieta de magma|Magma Rift
+Una cueva en la montaña. Sale humo caliente y la roca brilla rojo.|A cave in the mountain. Hot smoke pours out and the rock glows red.
+Gólems, salamandras y un dragón.|Golems, salamanders and a dragon.
+El Dragón Primordial|The Primordial Dragon
+el dragón primordial|the primordial dragon
+Quetzalcóatl|Quetzalcoatl
+La Serpiente Emplumada|The Feathered Serpent
+la serpiente emplumada|the feathered serpent
+La Leona del Sol|The Lioness of the Sun
+la leona del sol|the lioness of the sun
+La Serpiente del Mundo|The World Serpent
+la serpiente del mundo|the world serpent
+Huevo de dragón|Dragon egg
+Huevo de alebrije, una serpiente alada|Alebrije egg, a winged serpent
+Cachorro de león dormido|Sleeping lion cub
+Huevo de serpiente|Serpent egg
++#% daño mágico|+#% magic damage
+-#% vida máxima|-#% max HP
++# SPD a todos y +#% oro|+# SPD to everyone and +#% gold
+-# DEF a todos|-# DEF to everyone
++#% daño físico|+#% physical damage
+Las curaciones rinden #% menos|Healing is #% weaker
++# DEF a todos|+# DEF to everyone
+-# SPD a todos|-# SPD to everyone
+Huevo|Egg
+Cría|Hatchling
+Joven|Young
+Adulto|Adult
+huevo|egg
+cría|hatchling
+joven|young
+adulto|adult
++#% de daño|+#% damage
++#% de daño y +#% de vida|+#% damage and +#% HP
+Furia compartida|Shared Fury
++#% daño a todo el grupo|+#% damage for the whole party
+Escudo colectivo|Group Shield
+Vientos rápidos|Swift Winds
++# SPD a todos|+# SPD to everyone
+Vitalidad|Vitality
++#% vida máxima a todos|+#% max HP to everyone
+Regeneración|Regeneration
+Al ganar un combate, el grupo se cura #%|After winning a fight, the party heals #%
+Afinidad elemental|Elemental Affinity
+Tu ventaja elemental pega x# en vez de x#|Your elemental advantage hits x# instead of x#
+Segunda vida|Second Life
+En cada combate, el primer golpe mortal a cada héroe lo deja con # de vida|In each fight, the first lethal blow leaves each hero at # HP
+Hilo del destino|Thread of Fate
+Telaraña|Web
+Tormenta temporal|Time Storm
+Picadura eterna|Eternal Sting
+Grito de guerra|War Cry
+Garrotazo|Club Smash
+Lluvia de lanzas|Rain of Spears
+Ejecución|Execution
+Bruma salada|Salt Mist
+Mordida abisal|Abyssal Bite
+Rugido|Roar
+Coletazo|Tail Swipe
+Aliento de fuego|Fire Breath
+Garra de magma|Magma Claw
+Frío de la muerte|Chill of Death
+Mirada del Mictlán|Gaze of Mictlan
+Cosecha|Harvest
+maldición|curse
+veneno|poison
+quemadura|burn
+sangrado|bleeding
+Filo salino|Salt Edge
+Chispa arcana|Arcane Spark
+Piel de coral|Coral Skin
++#% vida máxima a todo el grupo|+#% max HP for the whole party
+Primera ola|First Wave
+Al empezar cada combate, # de daño a todos los enemigos|At the start of each fight, # damage to all enemies
+Buscacristales|Crystal Seeker
+#% de probabilidad de que cada enemigo suelte un cristal extra|#% chance for each enemy to drop an extra crystal
+Sanguijuela|Leech
+Te curas el #% del daño que haces|You heal for #% of the damage you deal
+Espinas|Thorns
+Los tanques devuelven # de daño al ser golpeados|Tanks deal # damage back when hit
+Despensa|Pantry
+Tus héroes tienen +#% de vida máxima.|Your heroes have +#% max HP.
+Cofre del tesoro|Treasure Chest
+Empiezas cada expedición con # de oro.|You start each expedition with # gold.
+Forja ancestral|Ancestral Forge
+Tu primer héroe empieza con # runa de fuerza.|Your first hero starts with # strength rune.
+Tu primer héroe empieza con # runas de fuerza.|Your first hero starts with # strength runes.
+Altar de cristales|Crystal Altar
+Empiezas con # cristales de cada elemento.|You start with # crystals of each element.
+Campo de entrenamiento|Training Grounds
+Los reclutas llegan con +# nivel.|Recruits arrive with +# level.
+Los reclutas llegan con +# niveles.|Recruits arrive with +# levels.
+Incubadora|Incubator
++#% de probabilidad de huevo en cada combate.|+#% egg chance in every fight.
+Contrato con herreros|Blacksmith Contract
+Más probabilidad de runas raras, épicas y míticas.|Higher chance of rare, epic and mythic runes.
+Misterio|Mystery
+Combate|Fight
+Runa|Rune
+Pasiva|Passive
+Curación|Healing
+Reclutar|Recruit
+Jefe|Boss
+Yunque|Anvil
+Vida|HP
+Runas|Runes
+sin runas|no runes
+Muralla|Wall
+· # tanques: el grupo recibe #% menos daño|· # tanks: the party takes #% less damage
+Lluvia de flechas|Rain of Arrows
+· # arqueras: +#% daño físico|· # archers: +#% physical damage
+Círculo arcano|Arcane Circle
+· # mágicos: +#% daño mágico|· # magic heroes: +#% magic damage
+Equilibrio|Balance
+· Tanque + físico + mágico: +#% daño y curas #% al ganar|· Tank + physical + magic: +#% damage and heal #% on victory
+débil a físico|weak to physical
+débil a magia|weak to magic
+resiste físico|resists physical
+resiste magia|resists magic
+Neblina temporal|Time Fog
+Neblina temporal:|Time Fog:
+No ves qué hay en las siguientes casillas.|You can't see what the next tiles hold.
+Luna de sangre|Blood Moon
+Luna de sangre:|Blood Moon:
+Enemigos #% más fuertes, pero dan #% más oro y experiencia.|Enemies are #% stronger, but give #% more gold and experience.
+Lluvia de estrellas|Starfall
+Lluvia de estrellas:|Starfall:
+Todo combate da el doble de oro.|Every fight gives double gold.
+Eclipse:|Eclipse:
+La magia pega #% más; lo físico, #% menos.|Magic hits #% harder; physical, #% softer.
+Luna llena|Full Moon
+Luna llena:|Full Moon:
+Lo físico pega #% más; la magia, #% menos.|Physical hits #% harder; magic, #% softer.
+Sientes que algo te observa desde los hilos.|You feel something watching you from the threads.
+Un hilo plateado tiembla cerca de tu pie.|A silver thread trembles near your foot.
+Por un instante, el viento suena como una risa.|For a moment, the wind sounds like laughter.
+Tienes la sensación de haber pisado aquí antes.|You have the feeling you've stepped here before.
+Los hilos vibran cada vez que das un paso.|The threads vibrate with every step you take.
+Una sombra con demasiadas patas se esconde cuando la miras.|A shadow with too many legs hides when you look at it.
+Escuchas un susurro: «sigue... sigue...».|You hear a whisper: “keep going... keep going...”.
+El tiempo se atora un segundo. Nadie más lo nota.|Time jams for a second. Nobody else notices.
+Una voz antigua murmura tu nombre.|An ancient voice murmurs your name.
+«Tejo y destejo. Tú también eres hilo.»|“I weave and unweave. You, too, are thread.”
+Los relojes de arena del camino corren al revés.|The hourglasses along the path run backwards.
+Ahora te sientes observado. Muy de cerca.|Now you feel watched. Very closely.
+«Ya casi, pequeño hilo. Ya casi.»|“Almost there, little thread. Almost.”
+«Cada paso que das, yo ya lo tejí.»|“Every step you take, I have already woven.”
+Ocho ojos brillan en la oscuridad. Luego, nada.|Eight eyes gleam in the dark. Then, nothing.
+«¿Sabes cuántos llegaron hasta aquí? Yo sí.»|“Do you know how many made it this far? I do.”
+La voz parece complacida. Donde señaló hay unas monedas.|The voice seems pleased. Where it pointed, there are some coins.
+Hiciste caso. La voz ríe bajito y te deja un regalo.|You listened. The voice chuckles and leaves you a gift.
+Ignoraste la voz. Algo en la oscuridad lo anotó.|You ignored the voice. Something in the dark took note.
+La voz se queda callada. Sientes frío en la nuca.|The voice falls silent. You feel a chill on your neck.
+La voz, ofendida, te manda compañía.|The voice, offended, sends you company.
+La voz que seguiste te estaba esperando aquí.|The voice you followed was waiting for you here.
+La voz que ignoraste te estaba esperando aquí.|The voice you ignored was waiting for you here.
+{} (+# oro)|{} (+# gold)
+Un huevo perdido|A lost egg
+Entre la hierba hay un huevo tibio. Lo mandas a tu hogar: ahí nacerá {}.|There's a warm egg in the grass. You send it home, where it will hatch into: {}.
+Cofre olvidado|Forgotten chest
+Alguien dejó un cofre entre la niebla. Dentro hay # de oro.|Someone left a chest in the fog. There's # gold inside.
+Un aventurero perdido te pide unirse a tu grupo.|A lost adventurer asks to join your party.
+Fuente encantada|Enchanted fountain
+El agua brilla. Todo el grupo recupera su vida completa, y los caídos se levantan.|The water glows. The whole party recovers full HP, and the fallen rise.
+Entre unas raíces asoma algo que brilla.|Something shiny peeks out from the roots.
+Entre unas raíces asoma una runa que brilla.|A glowing rune peeks out from the roots.
+¡Trampa!|Trap!
+El suelo cede y caen piedras. Cada héroe pierde #% de su vida.|The ground gives way and rocks fall. Each hero loses #% of their HP.
+Altar de sangre|Blood altar
+Un altar antiguo late en la oscuridad. Pide sangre a cambio de una runa poderosa.|An ancient altar throbs in the dark. It asks for blood in exchange for a powerful rune.
+Ofrecer sangre: todo el grupo pierde #% de vida a cambio de una runa épica o mejor|Offer blood: the whole party loses #% HP for an epic rune or better
+Irte sin tocarlo|Leave without touching it
+Mercader encapuchado|Hooded merchant
+Un mercader sin rostro te ofrece una pasiva sellada. No sabes cuál es.|A faceless merchant offers you a sealed passive. You don't know which one.
+Pagar # oro por una pasiva al azar|Pay # gold for a random passive
+Irte|Leave
+Ya tienes todas las pasivas. El mercader se encoge de hombros.|You already have every passive. The merchant shrugs.
+Vudú → {}: #|Voodoo → {}: #
+{} cae|{} falls
+{} cae.|{} falls.
+¡{} explota! # de daño y su veneno salta a los demás.|{} explodes! # damage and its poison leaps to the others.
+Bitácora: anotada la debilidad de {}.|Logbook: noted the weakness of {}.
+¡Crítico!|Critical!
+¡Crítico de {}!|Critical hit by {}!
+¡Súper eficaz! {} contra {}.|Super effective! {} against {}.
+Poco eficaz: {} resiste {}.|Not very effective: {} resists {}.
+{} golpea un punto débil.|{} hits a weak spot.
+{} resiste el golpe.|{} resists the blow.
+{} → {}: # de daño|{} → {}: # damage
+crítico|critical
+súper eficaz|super effective
+poco eficaz|not very effective
+punto débil|weak spot
+resiste|resists
+Absorbe|Absorbs
+El escudo de {} absorbe #|{}'s shield absorbs #
+¡Resiste!|Holds on!
+Ánima de {}|Soul of {}
+{} se levanta como ánima del Mictlán.|{} rises as a soul of Mictlan.
+Espinas #|Thorns #
+Espinas de {} devuelven #|{}'s thorns deal # back
+Provoca|Taunts
+¡Provoca!|Taunt!
+¡El dragón alza el vuelo! Solo arqueras y magia le pegan bien.|The dragon takes flight! Only archers and magic hit it well.
+¡Enfurece!|Enraged!
+{} se enfurece: pega #% más.|{} is enraged: hits #% harder.
+La Araña del Tiempo cambia a {}.|The Time Spider shifts to {}.
+Rebobina +#|Rewind +#
+¡La Araña rebobina el tiempo y recupera vida!|The Spider rewinds time and recovers HP!
+¡Andanada de lanzas! Caen sobre todo el grupo.|Spear volley! They fall on the whole party.
+¡El Rey Goblin llama a su horda!|The Goblin King calls his horde!
+¡La Araña suelta a sus crías!|The Spider releases her spiderlings!
+¡El Señor del Mictlán invoca ánimas!|The Lord of Mictlan summons souls!
+Sumergido|Submerged
+El Leviatán se sumerge: lo físico casi no le hace daño. Usa magia.|The Leviathan dives: physical attacks barely hurt it. Use magic.
+¡{}! Todo el grupo sufre {}.|{}! The whole party suffers {}.
+¡{}! {} queda aturdido.|{}! {} is stunned.
+Aturdido|Stunned
+Cargando {}…|Charging {}…
+{} empieza a cargar {}: llega el próximo turno.|{} starts charging {}: it lands next turn.
+¡{}! Tu grupo pega #% menos por # turnos.|{}! Your party hits #% softer for # turns.
+Débil|Weak
+¡{}! Va por {}.|{}! It goes for {}.
+¡{}! Golpea a todo el grupo.|{}! It hits the whole party.
+{} remata al más débil.|{} finishes off the weakest.
+{} drena vida.|{} drains life.
+{} se regenera.|{} regenerates.
+{} endurece su defensa.|{} hardens its defense.
+{} envenena al grupo por # turnos.|{} poisons the party for # turns.
+Veneno|Poison
+{} cura a {}.|{} heals {}.
+Tajo devastador|Devastating Slash
+Golpe de #% al objetivo.|Hits the target for #%.
+Escudo al grupo del #% de su vida máxima y provoca # turnos.|Shields the party for #% of the tank's max HP and taunts for # turns.
+Tormenta arcana|Arcane Storm
+Golpe de #% a todos los enemigos.|Hits all enemies for #%.
+# flechas de #% a enemigos al azar.|# arrows of #% at random enemies.
+Renacer|Rebirth
+Cura #% a todo el grupo y levanta a los caídos con #%.|Heals the whole party for #% and revives the fallen at #%.
+Golpe de #% al enemigo más grande que pueda rematar; si no puede rematar a nadie, al que tenga menos vida.|#% hit on the biggest enemy it can finish off; if it can't finish anyone, on the one with the least HP.
+Himno heroico|Heroic Hymn
++#% de daño al grupo por # turnos y escudo del #% de su vida.|+#% party damage for # turns and a shield worth #% of the bard's HP.
+Detonación|Detonation
+Iguala las maldiciones de todos al enemigo con más cargas (mínimo #). Tras # segundo explotan: #% de daño por cada maldición y se consumen.|Raises everyone's curses to match the most cursed enemy (minimum #). After # second they explode: #% damage per curse, consuming them.
+Juicio sagrado|Holy Judgment
+Golpe de #% al objetivo y cura #% al grupo.|Hits the target for #% and heals the party for #%.
+Corte del tiempo|Time Cut
+Golpe de #% al objetivo y #% a todos los demás.|Hits the target for #% and everyone else for #%.
+Bastión|Bastion
+Escudo al grupo del #% de su vida y provoca # turnos.|Shields the party for #% of the tank's HP and taunts for # turns.
+Muro eterno|Eternal Wall
+Escudo al grupo del #% de su vida, cura #% y provoca # turnos.|Shields the party for #% of the tank's HP, heals #% and taunts for # turns.
+Lluvia de meteoros|Meteor Rain
+Ráfaga certera|Keen Barrage
+Lluvia estelar|Star Rain
+Gran renacer|Great Rebirth
+Cura #% al grupo y levanta a los caídos con #%.|Heals the party for #% and revives the fallen at #%.
+Espíritus ancestrales|Ancestral Spirits
+Cura #% al grupo, levanta caídos con #% y da escudo del #%.|Heals the party for #%, revives the fallen at #% and grants a #% shield.
+Danza de sombras|Shadow Dance
+Ejecución de #% y luego otro golpe de #% al más débil.|#% execution, then another #% hit on the weakest.
+Filo del tiempo|Edge of Time
+Dos ejecuciones de #% seguidas.|Two #% executions in a row.
+Balada valiente|Brave Ballad
++#% de daño # turnos, escudo del #% y +# de energía al grupo.|+#% damage for # turns, a #% shield and +# energy for the party.
+Sinfonía del tiempo|Symphony of Time
+Coro de sapos|Toad Choir
+Invoca # sapos que no se pueden atacar: escupen a los enemigos (#% de daño) y los vuelven lentos (-#% velocidad, # turnos). Escupen ahora y al final del siguiente turno.|Summons # toads that can't be attacked: they spit at enemies (#% damage) and slow them (-#% speed, # turns). They spit now and at the end of the next turn.
+Invoca una muñeca de paja del lado enemigo con #% de las stats de la Tejedora. Provoca: tu grupo solo la ataca a ella, y todo el daño y los efectos que recibe los sufren también los demás enemigos.|Summons a straw doll on the enemy side with #% of the Weaver's stats. It taunts: your party attacks only the doll, and all the damage and effects it takes also hit the other enemies.
+Lento|Slowed
+¡{} usa {}!|{} uses {}!
+{} usa {}.|{} uses {}.
+Maldición x#|Curse x#
+{} canaliza: las maldiciones van a explotar.|{} channels: the curses are about to explode.
+¡Tres sapos saltan al combate!|Three toads leap into battle!
+¡Vudú!|Voodoo!
+Aparece una muñeca vudú del lado enemigo: todos la atacarán, y lo que reciba lo sufren los demás.|A voodoo doll appears on the enemy side: everyone will attack it, and whatever it takes, the others suffer.
+¡Revive!|Revived!
+{} está aturdido y pierde su turno.|{} is stunned and loses their turn.
+Regenera|Regenerates
+{} libera todo lo absorbido: Onda de choque de # a todos.|{} releases everything absorbed: a # shockwave to all.
+¡Onda de choque!|Shockwave!
+Onda de choque → {}: #|Shockwave → {}: #
+{} se planta: absorbe los golpes de todo el grupo este turno.|{} stands firm: absorbs the whole party's hits this turn.
+{} provoca: los enemigos irán por él.|{} taunts: enemies will go for them.
+Veneno x#|Poison x#
+Maldito|Cursed
+{} maldice a {}: pega menos y recibe más daño.|{} curses {}: it hits softer and takes more damage.
+{} pone un escudo de # a todo el grupo.|{} gives the whole party a # shield.
++# VEL|+# SPD
+♪ +#% daño|♪ +#% damage
+{} canta: el grupo pega #% más.|{} sings: the party hits #% harder.
+Rayo arcano|Arcane Bolt
+Punto cero|Ground Zero
+Tajo amplio|Wide Slash
+Doble tajo|Double Slash
+Tiro certero|Sure Shot
+Flecha perforante|Piercing Arrow
+Remate|Finisher
+¡Tiro certero!|Sure shot!
+Turno #|Turn #
+«Así que seguiste mi voz todo el camino... Buen hilo. Ahora rómpete.»|“So you followed my voice all the way... Good thread. Now snap.”
+«Ignoraste cada susurro. Bien. Te quiero despierto mientras te destejo.»|“You ignored every whisper. Good. I want you awake while I unweave you.”
+«Por fin, pequeño hilo. Te estuve observando desde el principio.»|“At last, little thread. I've been watching you from the start.”
+Clon de sombra → {}: #|Shadow clone → {}: #
+Veneno → {}: #|Poison → {}: #
+El grupo sufre {}.|The party suffers {}.
+Tu grupo ha caído. Revisa el registro para ver qué pasó.|Your party has fallen. Check the log to see what happened.
+{} sube a nivel #|{} reaches level #
+Hoy|Today
+actual|current
+Versión del juego|Game version
+El nombre necesita al menos # letras.|The name needs at least # letters.
+Revisando…|Checking…
+«{=}» ya es de otro jugador. Elige otro nombre, o escribe tu código si ese nombre es tuyo.|“{=}” already belongs to another player. Pick another name, or type your code if that name is yours.
+Ese nombre no se puede usar: solo letras, números, espacios, punto, guion y guion bajo (# a #).|That name can't be used: only letters, numbers, spaces, period, hyphen and underscore (# to #).
+No hay conexión con el ranking. Intenta más tarde.|Can't reach the ranking. Try again later.
+Escribe tu código completo.|Type your full code.
+Tu código secreto es|Your secret code is
+: anótalo para usar este nombre en otro navegador.|: write it down to use this name in another browser.
+Ver mi código|Show my code
+Juegas en línea como|You play online as
+Nombre|Name
+Código secreto|Secret code
+Reserva tu nombre para el ranking público|Reserve your name for the public ranking
+Cada nombre es único. Tus récords se suben solos al terminar cada expedición.|Every name is unique. Your records upload on their own when each expedition ends.
+Reservar|Reserve
+¿Ya tienes un nombre? Usa tu código|Already have a name? Use your code
+Entrar|Log in
+Ganó|Won
+Fase # · # pisos|Phase # · # floors
+Público|Public
+Récords|Records
+Volver|Back
+En este equipo|On this device
+No se pudo cargar el ranking público. Revisa tu conexión.|The public ranking couldn't load. Check your connection.
+Cargando ranking…|Loading ranking…
+Mejor expedición de cada jugador, de todo el mundo. Los puntos son la fama de la expedición.|Each player's best expedition, worldwide. Points are the expedition's fame.
+Mejores expediciones de todos los perfiles de este navegador. Los puntos son la fama que ganaste en la expedición.|Best expeditions of every profile in this browser. Points are the fame you earned in the expedition.
+Mejor expedición de cada jugador que juega Time Weaver dentro de Claude.|Best expedition of each player who plays Time Weaver inside Claude.
+El récord global solo funciona cuando el juego se abre dentro de Claude. Aquí se ven los récords de este equipo.|The global record only works when the game is opened inside Claude. These are the records on this device.
+Jugador|Player
+Puntos|Points
+Llegó a|Reached
+Enemigos|Enemies
+Aún no hay récords. Termina una expedición para aparecer aquí.|No records yet. Finish an expedition to show up here.
+Cerrar|Close
+Tu grupo|Your party
+Ataque|Attack
+Magia|Magic
+Defensa|Defense
+Velocidad|Speed
+Mejor en: {}|Better in: {}
+Peor en: {}|Worse in: {}
+Rasgo: {}|Trait: {}
+Ultimate · {}: {}|Ultimate · {}: {}
+Ultimate: {}: {}|Ultimate: {}: {}
+Ulti · {}|Ult · {}
+Daño|Damage
+Daño final = daño × Ataque ÷ (Ataque + Defensa). Si la defensa iguala al ataque, recibes la mitad. Cuanta más defensa, menos daño, pero nunca cero.|Final damage = damage × Attack ÷ (Attack + Defense). If defense equals attack, you take half. The more defense, the less damage, but never zero.
+Físico y mágico|Physical and magic
+Cada héroe es físico (ATK) o mágico (MAG). Los enemigos pueden ser débiles (×#) o resistentes (×#) a cada tipo. Se anota en la Bitácora al vencer uno.|Each hero is physical (ATK) or magic (MAG). Enemies can be weak (×#) or resistant (×#) to each type. The Logbook notes it once you beat one.
+Elementos|Elements
+Agua › Tierra › Fuego › Planta › Agua. El que gana pega ×# y el que pierde ×#. Cuenta al atacar y al recibir.|Water › Earth › Fire › Plant › Water. The winner hits ×# and the loser ×#. It counts both when attacking and when taking hits.
+Las casillas de runa (antes armas) te dan una runa para grabar en un héroe. Se acumulan para siempre en la expedición: fuerza +# de ataque o magia, vida +#%, guardia +# de defensa, presteza +# de velocidad. La rareza decide cuántas: común y rara ×#, épica y mítica ×#, legendaria ×#.|Rune tiles (formerly weapons) give you a rune to engrave on a hero. They stack for the whole expedition: strength +# attack or magic, life +#% HP, guard +# defense, haste +# speed. Rarity decides how many: common and rare ×#, epic and mythic ×#, legendary ×#.
+Rarezas de héroes|Hero rarities
+Común ×#, Raro ×#, Épico ×#, Mítico ×#, Legendario ×# en vida y ataque, y +# de defensa por cada rareza. El legendario cambia de nombre y brilla.|Common ×#, Rare ×#, Epic ×#, Mythic ×#, Legendary ×# to HP and attack, plus +# defense per rarity tier. Legendary heroes get a special name and glow.
+Cristales y yunque|Crystals and anvil
+Cada enemigo vencido suelta un cristal de su elemento (miniboss #, jefe #). En el yunque, # cristales del elemento del héroe le dan +# runa de fuerza (máximo # por héroe). También puedes forjar la runa que quieras: rara ×# por # cristales y # oro, épica ×# por # y #, legendaria ×# por # y #.|Every defeated enemy drops a crystal of its element (miniboss #, boss #). At the anvil, # crystals of the hero's element give them +# strength rune (maximum # per hero). You can also forge any rune you want: rare ×# for # crystals and # gold, epic ×# for # and #, legendary ×# for # and #.
+Fusión|Fusion
+Al reclutar, si el recluta tiene el mismo rol que alguien de tu grupo, puedes fusionarlos. Evoluciona (etapa # ×# vida y daño, etapa # ×#, +# DEF por etapa), se queda la rareza más alta y el elemento sale #/#. Cada evolución cambia su look y su forma de pelear. Guerrero: tajo en área que pierde fuerza / doble tajo a todos. Tanque: espinas / absorbe golpes del grupo y los suelta en onda. Maga: rayo / chispa que explota. Arquera: crítico cada # tiros / flecha que atraviesa. Hechicera: maldición con veneno / malditos que explotan. Bardo: escudos más fuertes / canciones que dan velocidad. Chamán: cura con regeneración / cura a todo el grupo. Asesina: crítico seguro a enemigos bajo #% / además un clon de sombra pega cada turno al enemigo de hasta atrás.|When recruiting, if the recruit has the same role as someone in your party, you can fuse them. The hero evolves (stage # ×# HP and damage, stage # ×#, +# DEF per stage), keeps the highest rarity, and the element is a #/# roll. Each evolution changes their look and how they fight. Warrior: area slash that loses strength / double slash on everyone. Tank: thorns / absorbs the party's hits and releases them as a shockwave. Mage: lightning / exploding spark. Archer: crit every # shots / piercing arrow. Witch: poisonous curse / cursed enemies explode. Bard: stronger shields / songs that grant speed. Shaman: healing with regeneration / heals the whole party. Assassin: guaranteed crit on enemies below #% / plus a shadow clone that hits the rearmost enemy every turn.
+Nivel de enemigos|Enemy level
+Cada enemigo muestra su nivel (Nv). Sube conforme avanzas en la telaraña. Compáralo con el de tus héroes para saber si vas atrasado o adelantado.|Each enemy shows its level (Lv). It rises as you advance through the web. Compare it with your heroes' to know if you're behind or ahead.
+Huevos y mascotas|Eggs and pets
+Cada combate tiene #% de probabilidad de soltar un huevo, el miniboss #% y el jefe #%. Cada huevo trae una mascota a tu hogar. Las # se coleccionan en la pestaña Mascotas de la Bitácora.|Each fight has a #% chance to drop an egg, minibosses #% and bosses #%. Each egg brings a pet to your home. All # are collected in the Pets tab of the Logbook.
+La voz|The voice
+A veces una voz sin cuerpo te dice por dónde ir (la casilla marcada con un ojo). Si le haces caso te deja oro; si la ignoras, lo anota. Quien la sigue mucho encuentra regalos en los misterios; quien la ignora mucho, trampas y emboscadas. La Araña también lo sabe.|Sometimes a bodiless voice tells you where to go (the tile marked with an eye). If you listen, it leaves you gold; if you ignore it, it takes note. Those who follow it often find gifts in mysteries; those who ignore it often find traps and ambushes. The Spider knows it too.
+Rasgos|Traits
+Cada clase tiene # héroes posibles y te toca uno al azar. Cada uno tiene un rasgo: +# de ataque, +# de defensa, +# de velocidad, +#% de vida, +#% de crítico o empezar con # de energía de ultimate.|Each class has # possible heroes and you get one at random. Each has a trait: +# attack, +# defense, +# speed, +#% HP, +#% crit chance or starting with # ultimate energy.
+Niveles|Levels
+Ganas experiencia en cada combate. Cada nivel da +#% de vida, +# de ataque y +# de defensa cada # niveles. Los reclutas llegan al #% del nivel de tu grupo.|You earn experience in every fight. Each level gives +#% HP, +# attack and +# defense every # levels. Recruits arrive at #% of your party's level.
+Escudo|Shield
+El bardo pone escudo a todo el grupo. Absorbe daño antes que la vida y se suma si le ponen otro.|The bard shields the whole party. It absorbs damage before HP and stacks if another is applied.
+Canción|Song
+Cada canción del bardo da +#% de daño a todo el grupo, hasta +#%. Dura todo el combate.|Each of the bard's songs gives the whole party +#% damage, up to +#%. Lasts the whole fight.
+Maldición|Curse
+La hechicera maldice: cada una hace que el enemigo pegue #% menos y reciba #% más daño. Se acumula hasta x#, y cada una se ve como un orbe girando.|The witch curses: each curse makes the enemy hit #% softer and take #% more damage. Stacks up to x#, and each one shows as a spinning orb.
+Veneno, quemadura, sangrado|Poison, burn, bleeding
+Daño al final de cada turno durante # turnos. Si lo vuelven a aplicar, se acumula hasta x# y multiplica el daño.|Damage at the end of each turn for # turns. If applied again, it stacks up to x# and multiplies the damage.
+Aturdido y débil|Stunned and weak
+Aturdido: pierde su siguiente turno. Débil: tu grupo pega #% menos mientras dure.|Stunned: loses the next turn. Weak: your party hits #% softer while it lasts.
+Atrae los golpes. Si un aliado está muy débil, provoca: todos los enemigos lo atacan a él.|Draws attacks. If an ally is very weak, the tank taunts: every enemy attacks the tank.
+Cada héroe tiene una barra dorada bajo su vida. Se llena #% por cada acción y #% cada vez que lo golpean. Llena, su siguiente turno lanza su ataque empoderado y se vacía. Cada combate empieza en cero.|Each hero has a golden bar under their HP. It fills #% per action and #% each time they're hit. When full, their next turn unleashes their empowered attack and it empties. Every fight starts at zero.
+Decide el orden de los turnos, mezclando héroes y enemigos.|Decides turn order, mixing heroes and enemies.
+Jefes|Bosses
+# ataques que rotan: área con daño continuo, aturdir, debilitar y un golpe fuerte al más débil. Desde el tercer mundo actúan dos veces por turno y a media vida se enfurecen. Cada uno tiene una mecánica propia.|# rotating attacks: an area hit with damage over time, a stun, a weaken and a heavy blow on the weakest. From the third world on they act twice per turn, and at half HP they become enraged. Each one has its own mechanic.
+Sinergias|Synergies
+# tanques: −#% de daño recibido. # arqueras: +#% físico. # mágicos: +#% mágico. Tanque + físico + mágico: +#% de daño y curas #% al ganar.|# tanks: −#% damage taken. # archers: +#% physical. # magic heroes: +#% magic. Tank + physical + magic: +#% damage and heal #% on victory.
+Si cambias de perfil, la partida en curso se pierde.|If you switch profiles, the current run is lost.
+Cada perfil guarda su propio avance en este navegador. Si cambias de perfil, la partida en curso se pierde.|Each profile saves its own progress in this browser. If you switch profiles, the current run is lost.
+¿Quién juega?|Who's playing?
+Cada perfil guarda su propio avance en este navegador.|Each profile saves its own progress in this browser.
+Nuevo perfil|New profile
+Crear|Create
+Perfil|Profile
+Perfil: {=}|Profile: {=}
+# fama|# fame
+Continuar|Continue
+Mundo # · piso #|World # · floor #
+Mejor: #|Best: #
+Abandonar|Abandon
+Expedición|Expedition
+Hogar|Home
+Bitácora|Logbook
+Notas del parche|Patch notes
+# oro|# gold
+# cristales|# crystals
+Guardado del hogar:|Home savings:
+Lo que te sobra de cada expedición llega aquí.|Whatever is left over from each expedition ends up here.
+Construcciones|Buildings
+Santuarios|Sanctuaries
+Cada criatura vive en el santuario de su elemento. Al juntar #, # y # de un elemento, tus héroes de ese elemento se vuelven más fuertes.|Each creature lives in the sanctuary of its element. Collect #, # and # of an element and your heroes of that element grow stronger.
+Colección|Collection
+Mundos|Worlds
+Contratos|Contracts
+Fama:|Fame:
+. Ganas fama al terminar cada expedición, por pisos, enemigos vencidos y oro. Con fama firmas contratos que traen más variedad, no más poder.|. You earn fame at the end of each expedition for floors, defeated enemies and gold. Use fame to sign contracts that bring more variety, not more power.
+Sin construir. {}|Not built. {}
+Al máximo|Maxed out
+Mejorar|Upgrade
+Construir|Build
+Construir · # oro · # cristales|Build · # gold · # crystals
+Mejorar · # oro · # cristales|Upgrade · # gold · # crystals
+Siguiente: {}|Next: {}
+nv #/#|lv #/#
+Vacío. Consigue huevos para llenarlo.|Empty. Find eggs to fill it.
+○ # criaturas: {} a héroes de {}|○ # creatures: {} for {} heroes
+✔ # criaturas: {} a héroes de {}|✔ # creatures: {} for {} heroes
+Santuario de {}|{} Sanctuary
+Mundo sin descubrir|Undiscovered world
+Firmado|Signed
+Firmar · # fama|Sign · # fame
+Tu compañero|Your companion
+Aventurero|Adventurer
+Siguiente etapa: {} a # XP|Next stage: {} at # XP
+Etapa máxima|Final stage
+Guardar|Save
+Tu nombre|Your name
+Regalo de {}, {}. Crece con cada expedición.|A gift from {}, {}. It grows with every expedition.
+Pacto: {}|Pact: {}
+Precio: {}|Price: {}
++#% daño y vida · +#% runas míticas|+#% damage and HP · +#% mythic runes
+Aún no da bonus: nace al llegar a # XP, lo que dan # mundos recorridos, aunque sea en varias partidas. Cada grieta en el huevo es una señal de que falta menos|No bonus yet: it hatches at # XP, which is what # completed worlds give, even across several runs. Every crack in the egg means it's getting closer
+Bendición: {}|Blessing: {}
+Te entrega: {}|Gives you: {}
+Elige tu deidad|Choose your deity
+¿A qué deidad le juras lealtad?|Which deity do you swear loyalty to?
+Solo eliges una vez. Te dará una bendición con un precio, y una cría de su linaje que crecerá contigo.|You only choose once. It will grant you a blessing with a price, and a hatchling of its lineage that will grow with you.
+Elige rol|Choose a role
+Con quién empiezas tu aventura. Su elemento y su rareza salen al azar. A los demás los reclutas en el camino.|Who you start your adventure with. Their element and rarity are random. You'll recruit the rest along the way.
+Requiere el {}|Requires the {}
+Ninguna activa. Prueba # tanques, # arqueras, # mágicos, o tanque + físico + mágico.|None active. Try # tanks, # archers, # magic heroes, or tank + physical + magic.
+Casilla oculta|Hidden tile
+la derecha|the right
+la izquierda|the left
+el camino del centro|the middle path
+Una voz sin cuerpo te susurra: «ve por {}». ¿La sigues o la ignoras?|A bodiless voice whispers: “take {}”. Do you follow it or ignore it?
+Subir|Move up
+Bajar|Move down
+nv #|lv #
+Nv #|Lv #
+#/# vida · ATK # · DEF # · SPD #|#/# HP · ATK # · DEF # · SPD #
+#/# vida · MAG # · DEF # · SPD #|#/# HP · MAG # · DEF # · SPD #
+{} · Runas|{} · Runes
+· Runas|· Runes
+Pasivas|Passives
+Pasivas grupales|Team passives
+Ninguno aún.|None yet.
+Debilidad: ?|Weakness: ?
+Objetivo: {}|Target: {}
+Ver resultados|See results
+Derrota|Defeat
+Absorbe ese daño antes de quitar vida. Se suma si le ponen otro.|Absorbs that much damage before losing HP. Stacks if another is applied.
+Pierde su próximo turno.|Loses the next turn.
+Los enemigos lo atacan a él hasta su siguiente turno.|Enemies attack this hero until their next turn.
+Daño al final de cada turno. xN = acumulaciones (multiplica el daño, hasta x#). El otro número son los turnos que quedan.|Damage at the end of each turn. xN = stacks (multiplies the damage, up to x#). The other number is the turns left.
+Tu grupo pega #% menos. El número son los turnos que quedan.|Your party hits #% softer. The number is the turns left.
+Himno|Hymn
+Himno #|Hymn #
++#% de daño al grupo. El número son los turnos que quedan.|+#% party damage. The number is the turns left.
+Canción del bardo: +#% de daño al grupo por canción, hasta +#%. Dura todo el combate.|Bard's song: +#% party damage per song, up to +#%. Lasts the whole fight.
+Cada maldición: pega #% menos y recibe #% más daño. Se acumula hasta x#.|Each curse: hits #% softer and takes #% more damage. Stacks up to x#.
+Lo físico le hace solo #% de daño. La magia pega normal.|Physical attacks only deal #% damage. Magic hits normally.
+Volando|Flying
+Lo físico cuerpo a cuerpo hace #%. Arqueras y magia pegan normal.|Melee physical deals #%. Archers and magic hit normally.
+Furia|Fury
+Pega #% más desde que bajó de la mitad de vida.|Hits #% harder since dropping below half HP.
+Defensa extra: reduce el daño que recibe.|Extra defense: reduces the damage it takes.
+Baba de sapo: #% menos velocidad, actúa después. El número son los turnos que quedan.|Toad slime: #% less speed, acts later. The number is the turns left.
+Todo tu grupo la ataca. Lo que ella recibe, lo reciben también los demás enemigos.|Your whole party attacks it. Whatever it takes, the other enemies take too.
+Registro de batalla|Battle log
+¡Emboscada! El misterio era una trampa.|Ambush! The mystery was a trap.
+¡{}! Ataques: {}, {}, {}, {}.|{}! Attacks: {}, {}, {}, {}.
+Miniboss: vencerlo da mejor botín.|Miniboss: beating it gives better loot.
+Combate automático. Toca un enemigo para que todos se enfoquen en él.|Automatic combat. Tap an enemy so everyone focuses on it.
+Velocidad x#|Speed x#
+Foco quitado: cada héroe elige solo.|Focus cleared: each hero picks on their own.
+Foco en {}.|Focusing {}.
+Tus cristales:|Your crystals:
+# · Oro: #|# · Gold: #
+Afilar runas|Sharpen runes
+# cristales del elemento del héroe = runa de fuerza de su elemento (×#). Máximo # veces por héroe en el yunque.|# crystals of the hero's element = strength rune of that element (×#). Maximum # times per hero at the anvil.
+Forjar una runa|Forge a rune
+Usa cristales de cualquier elemento, más oro. Tú eliges el tipo de runa.|Uses crystals of any element, plus gold. You choose the type of rune.
+Ya está al máximo|Already maxed out
+· Ya está al máximo|· Already maxed out
+· Cuesta # {}|· Costs # {}
+⚔ fuerza|⚔ strength
+♥ vida|♥ life
+⛨ guardia|⛨ guard
+➶ presteza|➶ haste
+fuerza|strength
+guardia|guard
+presteza|haste
+Runa de fuerza ×#|Strength rune ×#
+Runa de vida ×#|Life rune ×#
+Runa de guardia ×#|Guard rune ×#
+Runa de presteza ×#|Haste rune ×#
+Runa de fuerza|Strength rune
+Runa de vida|Life rune
+Runa de guardia|Guard rune
+Runa de presteza|Haste rune
+{} · # cristales y # oro|{} · # crystals and # gold
+{} · ×#|{} · ×#
+Ya está en su forma máxima.|Already in final form.
+{} evoluciona a|{} evolves into
+: ×# vida y daño, +# DEF. Se queda la rareza más alta ({}) y el elemento sale #/#: {} o {}.|: ×# HP and damage, +# DEF. Keeps the highest rarity ({}) and the element is a #/# roll: {} or {}.
+Fusionar {} con {}|Fuse {} with {}
+Dos del mismo rol se fusionan en una evolución. No ocupa lugar en el grupo.|Two of the same role fuse into an evolution. It doesn't take a party slot.
+¡Huevo de {} encontrado! Ya está en tu hogar.|{} egg found! It's already in your home.
+Cristales: {}|Crystals: {}
+Cristales: +#|Crystals: +#
+Victoria|Victory
++# XP para cada héroe · +# oro|+# XP for each hero · +# gold
+Los caídos se levantan con # de vida.|The fallen get back up with # HP.
+Botín del miniboss: elige uno|Miniboss loot: choose one
+Runa épica o mejor|Epic rune or better
+Da # runas o más.|Gives # runes or more.
+Elige entre dos.|Choose between two.
+Curación total|Full heal
+Todo el grupo a vida completa.|The whole party back to full HP.
+Seguir|Continue
+La telaraña tiembla. Algo nuevo se ha desbloqueado… (próximamente)|The web trembles. Something new has been unlocked… (coming soon)
+Completaste la fase #. La fase # viene más difícil.|You completed phase #. Phase # will be harder.
+Lo que sigue es más duro. Elige una:|What comes next is tougher. Choose one:
+(tienes x# → x#)|(you have x# → x#)
+Pasiva grupal|Team passive
++# XP · +# oro · grupo curado|+# XP · +# gold · party healed
+Recompensa mayor: elige una|Major reward: choose one
+Pasiva para el equipo|Passive for the team
+Runa para un héroe|Rune for one hero
+Fase #|Phase #
+Los mundos se abren de nuevo, y ahora son más peligrosos.|The worlds open up again, and now they're more dangerous.
+Todos los hilos llevan al centro|All threads lead to the center
+El camino sigue|The path goes on
+El camino se divide|The path splits
+Solo queda una ruta.|Only one route remains.
+Elige con lo que ves. No hay vuelta atrás.|Choose based on what you see. There's no turning back.
+Adelante|Forward
+Camino derecho|Right path
+Camino izquierdo|Left path
+Sientes la presencia de {}.|You feel the presence of {}.
+Runa encontrada|Rune found
+Grábala en un héroe. Las runas se acumulan para siempre en esta expedición. Si la runa es del elemento del héroe rinde #% más; si es de otro elemento, #% menos.|Engrave it on a hero. Runes stack for the whole expedition. If the rune matches the hero's element it's #% stronger; if it's another element, #% weaker.
+Le daría fuerza ×# · mismo elemento|Would give strength ×# · same element
+Le daría fuerza ×# · otro elemento|Would give strength ×# · other element
+Le daría vida ×# · mismo elemento|Would give life ×# · same element
+Le daría vida ×# · otro elemento|Would give life ×# · other element
+Le daría guardia ×# · mismo elemento|Would give guard ×# · same element
+Le daría guardia ×# · otro elemento|Would give guard ×# · other element
+Le daría presteza ×# · mismo elemento|Would give haste ×# · same element
+Le daría presteza ×# · otro elemento|Would give haste ×# · other element
+Le daría {} ×#|Would give {} ×#
+Cambiar opciones · # oro|Change options · # gold
+Ya tienes todas las pasivas.|You already have every passive.
+Elige una pasiva|Choose a passive
+Manantial tibio|Warm spring
+El grupo recupera #% de vida.|The party recovers #% HP.
+Soltar|Let go
+Grupo lleno|Party full
+Para sumarlo, suelta a alguien. Pasa el mouse sobre cada uno para comparar.|To add this hero, let someone go. Hover over each one to compare.
+Mejor no|Never mind
+Un encuentro|An encounter
+No queda nadie nuevo por reclutar.|There's nobody new left to recruit.
+Máximo # en el grupo. Quien se una llega a nivel #, un poco por debajo de tu grupo.|Maximum # in the party. Whoever joins arrives at level #, a bit below your party.
+Seguir sin reclutar|Continue without recruiting
+Legendario · {}|Legendary · {}
+Sin descubrir|Undiscovered
+Vence uno para anotar su debilidad|Defeat one to note its weakness
+{} DEF # · SPD # · vencidos: #|{} DEF # · SPD # · defeated: #
+Vive en tu hogar|Lives in your home
+Vive en tu hogar ×#|Lives in your home ×#
+Huevo sin encontrar|Egg not found yet
+Legendario: {}|Legendary: {}
+Requiere un contrato|Requires a contract
+Sin reclutar|Not recruited
+Guía|Guide
+Mascotas|Pets
+Tu aventura termina aquí|Your adventure ends here
+Llegaste a la fase #, con # pisos recorridos.|You reached phase #, with # floors cleared.
+pisos|floors
+enemigos|enemies
+oro|gold
+fama|fame
+Al hogar se van|Going home with you:
+# de oro|# gold
+y|and
+para construir mejoras.|to build upgrades.
+Volver a casa|Back home
+Ver récords|See records
+{} nació|{} hatched
+{} creció|{} grew
+¡{} nació!|{} hatched!
+¡{} creció!|{} grew!
+Ahora es {}.|Now: {}.
+{=} ganó # de experiencia.|{=} earned # experience.
+Bajo {}|Under {}
+Cristales por elemento. Se usan en el yunque.|Crystals by element. Used at the anvil.
+Mundo #/# · piso #/#|World #/# · floor #/#
+Poder|Power
+Oro|Gold
+Cristales|Crystals
+Empezar una expedición nueva|Start a new expedition
+Sala|Lobby
+Reiniciar run|Restart run
+Elige tu siguiente camino. Cada ícono te dice a qué vas.|Choose your next path. Each icon tells you what awaits.
+Elige por dónde empezar. Cada ícono te dice a qué vas.|Choose where to start. Each icon tells you what awaits.
+Rueda del mouse: zoom · Arrastra: mover|Mouse wheel: zoom · Drag: move
+Abrir o cerrar el HUD|Open or close the HUD
+¿Reiniciar la expedición?|Restart the expedition?
+Vuelves al piso # con el mismo campeón, desde nivel #. Esta partida se borra sin recompensas.|You go back to floor # with the same champion, from level #. This run is erased with no rewards.
+Reiniciar|Restart
+Seguir jugando|Keep playing
+¿Abandonar la expedición?|Abandon the expedition?
+La partida termina aquí. Te quedas con la fama de lo que llevas.|The run ends here. You keep the fame you've earned so far.
+¡Fusión!|Fusion!
+{} y {} se funden en uno solo: {}, {} de {}, rareza {}. Vida al máximo.|{} and {} merge into one: {}, {} of {}, {} rarity. Full HP.
+El yunque truena. Forjaste una runa nueva.|The anvil thunders. You forged a new rune.
+El altar acepta tu sangre y te entrega un arma.|The altar accepts your blood and grants you a rune.
+El sello se rompe: {}.|The seal breaks: {}.
+Armando el teatro de papel…|Setting up the paper theatre…
+Idioma|Language`;
+let LANG='es';try{if(localStorage.getItem('tw-lang')==='en')LANG='en'}catch(e){}document.documentElement.lang=LANG;
+const TX=(()=>{const X=new Map(),P=[],C=new Map(),NUM=/\d+(?:\.\d+)?/g,q=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ const add=(a,b)=>{if(!a.includes('{'))return X.set(a,b);const ty=[];let lit='';const re=a.split(/(\{=?\}|#)/).map(t=>{if(t==='#'){ty.push('n');return'(\\d+(?:\\.\\d+)?)'}if(t==='{}'||t==='{=}'){ty.push(t==='{}'?'t':'r');return'(.+?)'}if(t.length>lit.length)lit=t;return q(t)}).join('');P.push({re:new RegExp('^'+re+'$'),lit,ty,b})};
+ TXT_EN.split('\n').forEach(l=>{const i=l.indexOf('|');add(l.slice(0,i),l.slice(i+1))});
+ [['Feroz','Fierce'],['Firme','Steady'],['Veloz','Swift'],['Robusto','Sturdy'],['Robusta','Sturdy'],['Sabio','Wise'],['Sabia','Wise'],['Certero','Keen'],['Certera','Keen']].forEach(([e,n])=>['Guerrero','Tanque','Maga','Arquera','Chamán','Asesina','Bardo','Hechicera'].forEach(r=>X.set(r+' '+e,n+' '+X.get(r))));
+ const SP={Zorro:'Fox',Gato:'Cat',Murciélago:'Bat',Pez:'Fish',Pingüino:'Penguin',Ajolote:'Axolotl',Rana:'Frog',Hongo:'Mushroom',Conejo:'Bunny',Tortuga:'Turtle',Búho:'Owl',Limo:'Slime'},VA={Brasa:'Ember',Ceniza:'Ash',Lava:'Lava',Solar:'Solar',Fénix:'Phoenix',Marea:'Tide',Espuma:'Foam',Coral:'Coral',Abisal:'Abyssal',Glaciar:'Glacial',Musgo:'Moss',Flor:'Blossom',Helecho:'Fern',Jade:'Jade',Espina:'Thorn',Arena:'Sand',Roca:'Rock',Ámbar:'Amber',Cuarzo:'Quartz',Obsidiana:'Obsidian'};
+ for(const a in SP)for(const b in VA)X.set(a+' '+b,VA[b]+' '+SP[a]);
+ const go=s=>{const n=[],k=s.replace(/#/g,'№').replace(NUM,m=>(n.push(m),'#'));let t=X.get(k),i=0;if(t!==undefined)return t.replace(/#/g,()=>n[i++]).replace(/№/g,'#');
+  for(const p of P){if(!s.includes(p.lit))continue;const m=p.re.exec(s);if(!m)continue;const g=[],d=[];p.ty.forEach((y,j)=>(y==='n'?d:g).push(y==='t'?tx(m[j+1]):m[j+1]));let a=0,b=0;return p.b.replace(/\{=?\}|#/g,z=>z==='#'?d[b++]:g[a++])}
+  if(s.includes(' · '))return s.split(' · ').map(tx).join(' · ');
+  const m=/^([·○✔•\s.,:;¡¿!?«»()+\-→]*)([\s\S]*?)([\s·.,:;!?«»()…→]*)$/.exec(s);if(m&&m[2]&&m[2]!==s)return m[1].replace(/[¡¿]/g,'').replace('«','“')+tx(m[2])+m[3].replace('»','”');
+  if(tx.miss&&/[a-záéíóúñ]{2}/i.test(s))tx.miss.add(s);return s};
+ const tx=s=>{if(!/[a-záéíóúñ¿]/i.test(s))return s;let r=C.get(s);if(r===undefined){r=go(s);if(C.size>4000)C.clear();C.set(s,r)}return r};
+ const done=new WeakMap(),AT=['title','placeholder','aria-label'];
+ const node=n=>{const d=n.data;if(done.get(n)===d)return;const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(d),o=m[2]?m[1]+tx(m[2].replace(/\s+/g,' '))+m[3]:d;if(o!==d)n.data=o;done.set(n,o)};
+ const attr=e=>{for(const a of AT){const v=e.getAttribute(a);if(v){const o=tx(v);if(o!==v)e.setAttribute(a,o)}}};
+ const tree=n=>{if(n.nodeType===3)return node(n);if(n.nodeType!==1||/^(SCRIPT|STYLE|svg)$/.test(n.nodeName))return;attr(n);for(let c=n.firstChild;c;c=c.nextSibling)tree(c)};
+ const mo=new MutationObserver(L=>{if(LANG!=='en')return;for(const m of L){if(m.type==='childList')m.addedNodes.forEach(x=>{const w=x.parentNode;if(w&&!/^(SCRIPT|STYLE)$/.test(w.nodeName))tree(x)});else if(m.type==='attributes')attr(m.target);else node(m.target)}mo.takeRecords()});
+ mo.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:AT});
+ return tx})();
+const setLang=l=>{LANG=l==='en'?'en':'es';try{localStorage.setItem('tw-lang',LANG)}catch(e){}document.documentElement.lang=LANG;render()};
+
 const $=s=>document.querySelector(s);
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -1508,54 +2435,55 @@ function vHogar(){const own=CPETS.filter(p=>(meta.pets||{})[p.id]);return`<secti
 <h3>Mundos</h3><div class="worlds">${Object.keys(W).map(k=>meta.worlds[k]?`<div class="world on"><span class="wpv">${ART.bg(k)}</span><b>${W[k].n}</b><span>${W[k].d}</span></div>`:`<div class="world"><span class="wpv unk">${ART.bg(k)}</span><b>???</b><span>Mundo sin descubrir</span></div>`).join('')}</div>
 <div class="casa"><h3>Contratos</h3><p>Fama: <b class="fama">${meta.fama}</b>. Ganas fama al terminar cada expedición, por pisos, enemigos vencidos y oro. Con fama firmas contratos que traen más variedad, no más poder.</p>
 <div class="cards">${Object.entries(CON).map(([k,c])=>`<div class="card"><b>${c.n}</b><span>${c.d}</span>${meta.con[k]?'<span class="ok">Firmado</span>':`<button class="btn sm" data-act="buy:${k}" ${meta.fama<c.cost?'disabled':''}>Firmar · ${c.cost} fama</button>`}</div>`).join('')}</div></div></section>`}
-const VER='0.82';
+const VER='0.83';
 const NOTAS=[
- ['0.82','Hoy',['Arte nuevo en todo el juego: estilo de stickers y recortes de papel por capas, con contorno grueso, borde blanco y sombras que dan profundidad.','Los 8 héroes rediseñados en sus 3 fases y con los colores de su elemento. Cada pieza (capa, pelo, cuerpo, cabeza, arma) va en su propia capa y se mueve por separado; además parpadean.','Todos los enemigos y jefes redibujados. Los minijefes que eran copias de color ahora tienen diseño propio: Jabalí, Árbol Gruñón, Tiburón Martillo, Sirena, Llorona y Alebrije, entre otros.','Cada mundo es un teatro de papel con fondos por capas que se mueven con el mouse: castillo, arrecife, Valle de las Ánimas, volcán y el Nexo.','Las 60 criaturas, las mascotas de deidad, los huevos, los santuarios, las casillas del mapa, los íconos y los menús también cambiaron.','En combate: los golpes sueltan estrellas de papel, los escudos son burbujas, los caídos quedan tirados en gris y los jefes tienen ataques nuevos a la vista (la ola del Leviatán, el fuego del dragón, las lanzas del Rey Goblin).','En celular, Tu grupo queda abajo en pequeño para no tapar el mapa; tócalo para ver los detalles.','La escena de combate crece en pantallas grandes, y el mapa se centra en el espacio libre para que Tu grupo no tape tus opciones.']],
- ['0.81','',['Los esbirros que invocan los jefes desaparecen al morir y su lugar se usa para la siguiente invocación. Ya no se llena la pantalla de cadáveres.']],
- ['0.80','',['Tu expedición se guarda sola: si cierras el juego, al volver aparece Continuar y sigues en el mismo piso (si cierras a mitad de combate, vuelves al mapa antes de esa pelea).','Nueva sección Récords en el menú: tabla con las mejores expediciones de todos los perfiles, y una tabla Global con la mejor de cada jugador cuando se juega dentro de Claude.']],
- ['0.79','',['Las 60 criaturas rediseñadas: más grandes, con ojos brillantes, colores y detalles. Cada especie pertenece a un elemento (Fuego: zorro, gato, murciélago · Agua: pez, pingüino, ajolote · Planta: rana, hongo, conejo · Tierra: tortuga, búho, limo).','Hogar: 4 santuarios, uno por elemento. Al juntar 5, 10 y 15 criaturas de un elemento, tus héroes de ese elemento ganan +5% de daño, luego +5% de vida, y al completar +5% de daño y vida más.']],
- ['0.78','',['Gran Chamán: su ulti Gran renacer ahora cura 50% al grupo (antes 35%).']],
- ['0.77','',['En Tu grupo, al pasar el mouse sobre un héroe se ve qué hace su ulti en su fase actual.']],
- ['0.76','',['Arreglado: al vencer a un jefe el huevo aparecía dos veces en la pantalla de victoria. Siempre fue un solo huevo; ahora se muestra una vez.']],
- ['0.75','',['Al encontrar una runa vuelve a verse en cada héroe cómo quedarían sus stats: vida, ataque/magia, defensa y velocidad, antes → después.']],
- ['0.74','',['Las pasivas ya se pueden repetir y se acumulan sin límite: dos Chispas arcanas = +50% de daño mágico, dos Filos = +50% físico, y así con todas (vida, espinas, sanguijuela, cristales, segunda vida, etc.). La carta te dice cuántas llevas.']],
- ['0.73','',['Ultis nuevas de la Hechicera. Base: Detonación (iguala las maldiciones al enemigo con más cargas y, tras canalizar 1 segundo, explotan). Bruja Mayor: Coro de sapos (sapos que no se pueden atacar, escupen y vuelven lentos a los enemigos). Tejedora: Muñeca vudú (muñeca de paja del lado enemigo que provoca; todo lo que recibe lo sufren los demás enemigos).']],
- ['0.72','',['Cada clase tiene una ulti nueva en cada evolución (fase 2 y fase 3). Ejemplos: Maga → Lluvia de meteoros → Supernova; Hechicera → Plaga → Telaraña de maldiciones; Asesina → Danza de sombras → Filo del tiempo. Pasa el mouse por la barra de energía para ver cuál tiene.']],
- ['0.71','',['El mapa ahora deja moverlo mucho más allá de los bordes y alejarlo más, para que siempre llegues a la casilla del jefe.','Puedes arrastrar el cuadro de Tu grupo a donde quieras tomándolo del título; se queda donde lo dejes.']],
- ['0.70','',['Caminos como en tu dibujo: de cada casilla salen dos caminos rectos en V hacia adelante, uno a cada lado, y cada uno se vuelve a abrir en dos. Al final se cierran hacia el jefe.']],
- ['0.69','',['Se quitó la tabla de elementos de arriba del mapa (ya se explica en los cristales).','Tu grupo se ve más transparente sobre el mapa; al pasar el mouse se ve completo.']],
- ['0.68','',['El mapa ocupa toda la pantalla; el HUD y Tu grupo flotan encima.','Sin barras de desplazamiento: arrastra para moverte y usa la rueda del mouse para hacer zoom.','Los caminos de luz van en línea recta a la casilla siguiente.']],
- ['0.67','',['La telaraña sigue igual, pero los caminos ahora se abren como un cono: desde cada casilla tienes dos opciones justo adelante, una a cada lado, y de cada una salen otras dos.']],
- ['0.66','',['Botón Reiniciar run en el mapa: vuelves al piso 1 con el mismo campeón (misma clase, elemento y rareza), desde nivel 1 y sin recompensas.','Aura de rareza más grande en Tu grupo.']],
- ['0.65','',['Nombres genéricos por clase según su rasgo: Maga Sabia, Guerrero Feroz, Arquera Certera… Los legendarios conservan su nombre especial.','En Tu grupo cada héroe brilla con el aura del color de su rareza y la muestra escrita.']],
- ['0.64','',['Jefes animados: el Dragón aletea (más rápido cuando vuela) y mueve la cola, el Leviatán hace olas, el Mictlán mece su penacho, la Araña mueve las patas.','Ataques en área visibles: aliento de fuego, ola de marea, viento de ánimas, lluvia de lanzas y tormenta de hilos.']],
- ['0.63','',['Mascotas de las deidades rediseñadas y animadas: el alebrije de Quetzalcóatl ahora es una serpiente emplumada con alas que aletean, el cachorro de Sekhmet trae un disco solar que gira, y la cría de Jörmungandr es una serpiente enroscada con runas que brillan.','El dragón de Ignaris aletea y mueve la cola.']],
- ['0.62','',['Eventos de mundo más frecuentes (neblina, luna de sangre, lluvia de estrellas, eclipse, luna llena) y ahora se ven en el mapa con su propio color.','La Araña susurra más seguido.']],
- ['0.61','',['Al encontrar un huevo, aparece en la pelea flotando y meciéndose como campana, y luego sale «¡Huevo de … encontrado!».']],
- ['0.60','',['Jefes rediseñados: Rey Goblin, Leviatán, Dragón (ahora sí es dragón), Señor del Mictlán y Araña del Tiempo.','Todos los enemigos y mascotas tienen contorno y luz para verse con más volumen.','El dragón compañero ahora es negro con azul neón, como su huevo.']],
- ['0.59','',['5 héroes por clase, cada uno con su rasgo (ataque, defensa, velocidad, vida, crítico o ultimate inicial). Te toca uno al azar.','Los ataques mágicos y rayos son del color del elemento del héroe.','Runas con elemento: del mismo elemento que el héroe rinden 50% más; de otro, 25% menos.']],
- ['0.58','',['Las armas ahora son Runas: se graban en un héroe y se acumulan, nunca reemplazan.','4 runas: fuerza, vida, guardia y presteza. La rareza decide cuántas da.','Yunque: afila runas con cristales o forja la runa que quieras.','Se quitó el inventario de armas.']],
- ['0.57','',['Hogar: el oro y los cristales que te sobran de cada expedición se guardan aquí.','Construcciones permanentes: Despensa, Cofre del tesoro, Forja ancestral, Altar de cristales, Campo de entrenamiento e Incubadora.','Se quitó el Contrato élfico: ya no hacía falta.']],
- ['0.56','',['Lore: la Araña empieza a hablarte mientras avanzas; sus mensajes se vuelven más raros cerca del Nexo.','La voz: a veces te dice por dónde ir (casilla con un ojo). Seguirla o ignorarla cambia lo que encuentras, y lo que te dice la Araña al final.']],
- ['0.55','',['Cada combate puede soltar un huevo: 5% normal, 15% miniboss, 40% jefe.','La colección de la Bitácora ahora es de Mascotas (60) en vez de Héroes.']],
- ['0.54','',['Nuevo: notas del parche en el menú principal.','Número de versión en la esquina de la pantalla.']],
- ['0.53','',['Mapa: las casillas vuelven a mostrar su ícono y ya no brillan; el brillo va en el camino que lleva a ellas.','Textos de Chamán y Asesina actualizados.']],
- ['0.52','',['Un solo modelo por clase. Al empezar solo eliges clase: el elemento y la rareza salen al azar.','Los reclutas también salen con clase, elemento, rareza y nombre al azar.']],
- ['0.51','',['Telaraña alineada: cada casilla queda en un cruce y los caminos siguen los hilos.','Camino de luz: dorado lo recorrido, cian lo que puedes tomar.']],
- ['0.50','',['Jefes: el ataque a todo el grupo llega al turno 3 con aviso y pega menos.','Los jefes actúan dos veces por turno hasta el mundo 3.']],
- ['0.49','',['Looks nuevos de evolución para Hechicera, Bardo, Chamán, Maga y Asesina.']],
- ['0.48','',['Telaraña de 13 pisos.','Los enemigos muestran su nivel (Nv).','Asesina: ejecución inteligente, remate con crítico y clon de sombra.']],
- ['0.47','',['Cada clase con evolución única: look y forma de atacar.','Chamán: cura a quien esté bajo 50%; si no, ataca.']],
- ['0.46','',['Archimaga: Rayo arcano. Tejedora Arcana: Punto cero, la chispa que explota.','Primer sonido del juego.']],
- ['0.45','',['El mapa ya no repite casillas especiales seguidas.','Poderes ahora se llaman Pasivas. Nueva pasiva: Buscacristales.','Ícono de Maga: sombrero de mago.']],
- ['0.44','',['Fusión de héroes del mismo rol, con 3 etapas de evolución por clase.']],
- ['0.43','',['Cristales por elemento y casilla de Yunque: templar y forjar armas, hasta la legendaria.']],
- ['0.42','',['Balance: Señor del Mictlán y Leviatán menos letales.','Rey Goblin ahora lanza andanadas de lanzas en vez de invocar.']],
- ['0.40','',['El juego se llama Time Weaver y ya está en GitHub para jugar con amigos.']]];
-function vNotas(){return`<div class="bh"><h2>Notas del parche</h2><button class="ghost sm" data-act="home">Volver</button></div><p class="mut">Versión actual: v${VER}</p>${NOTAS.map(([v,t,l],i)=>`<section class="pnote ${i?'':'cur'}"><h3>v${v}${i?'':' · <span class="evt">actual</span>'}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('')}`}
+ ['0.83','Hoy',['Ahora el juego también está en inglés: botón ES / EN arriba, junto a tu perfil. Cambia al instante y este navegador lo recuerda.','El mapa queda despejado: todo el HUD vive en la burbuja de tu mascota. Un toque lo abre y otro lo cierra. Si aparece un «!», hay un evento o un susurro nuevo por leer.','El color de los eventos de mundo ahora cubre todo el mapa, y su aviso vuelve a mostrar el ícono.'],["The game is now also in English: ES / EN button at the top, next to your profile. It switches instantly and this browser remembers it.","The map is clear now: the whole HUD lives in your pet's bubble. One tap opens it and another closes it. If a “!” shows up, there's a new event or whisper to read.","World event colors now cover the whole map, and their notice shows its icon again."]],
+ ['0.82','',['Arte nuevo en todo el juego: estilo de stickers y recortes de papel por capas, con contorno grueso, borde blanco y sombras que dan profundidad.','Los 8 héroes rediseñados en sus 3 fases y con los colores de su elemento. Cada pieza (capa, pelo, cuerpo, cabeza, arma) va en su propia capa y se mueve por separado; además parpadean.','Todos los enemigos y jefes redibujados. Los minijefes que eran copias de color ahora tienen diseño propio: Jabalí, Árbol Gruñón, Tiburón Martillo, Sirena, Llorona y Alebrije, entre otros.','Cada mundo es un teatro de papel con fondos por capas que se mueven con el mouse: castillo, arrecife, Valle de las Ánimas, volcán y el Nexo.','Las 60 criaturas, las mascotas de deidad, los huevos, los santuarios, las casillas del mapa, los íconos y los menús también cambiaron.','En combate: los golpes sueltan estrellas de papel, los escudos son burbujas, los caídos quedan tirados en gris y los jefes tienen ataques nuevos a la vista (la ola del Leviatán, el fuego del dragón, las lanzas del Rey Goblin).','En celular, Tu grupo queda abajo en pequeño para no tapar el mapa; tócalo para ver los detalles.','La escena de combate crece en pantallas grandes, y el mapa se centra en el espacio libre para que Tu grupo no tape tus opciones.'],["New art across the whole game: a layered sticker and paper cut-out style, with thick outlines, white borders and shadows that add depth.","All 8 heroes redesigned in their 3 phases, wearing the colors of their element. Each piece (cape, hair, body, head, weapon) sits on its own layer and moves separately; they blink, too.","Every enemy and boss redrawn. Minibosses that used to be recolors now have their own design: Boar, Grumpy Tree, Hammerhead Shark, Siren, Llorona and Alebrije, among others.","Each world is a paper theatre with layered backgrounds that move with the mouse: castle, reef, Valley of Souls, volcano and the Nexus.","The 60 creatures, deity pets, eggs, sanctuaries, map tiles, icons and menus changed as well.","In combat: hits burst into paper stars, shields are bubbles, the fallen lie down in gray, and bosses have new visible attacks (the Leviathan's wave, the dragon's fire, the Goblin King's spears).","On phones, Your party sits small at the bottom so it doesn't cover the map; tap it to see the details.","The combat scene grows on big screens, and the map centers on the free space so Your party doesn't cover your options."]],
+ ['0.81','',['Los esbirros que invocan los jefes desaparecen al morir y su lugar se usa para la siguiente invocación. Ya no se llena la pantalla de cadáveres.'],["Minions summoned by bosses vanish when they die and their spot is reused for the next summon. No more screens full of corpses."]],
+ ['0.80','',['Tu expedición se guarda sola: si cierras el juego, al volver aparece Continuar y sigues en el mismo piso (si cierras a mitad de combate, vuelves al mapa antes de esa pelea).','Nueva sección Récords en el menú: tabla con las mejores expediciones de todos los perfiles, y una tabla Global con la mejor de cada jugador cuando se juega dentro de Claude.'],["Your expedition saves itself: if you close the game, Continue appears when you return and you stay on the same floor (if you close mid-fight, you go back to the map before that fight).","New Records section in the menu: a table with the best expeditions of every profile, and a Global table with each player's best when playing inside Claude."]],
+ ['0.79','',['Las 60 criaturas rediseñadas: más grandes, con ojos brillantes, colores y detalles. Cada especie pertenece a un elemento (Fuego: zorro, gato, murciélago · Agua: pez, pingüino, ajolote · Planta: rana, hongo, conejo · Tierra: tortuga, búho, limo).','Hogar: 4 santuarios, uno por elemento. Al juntar 5, 10 y 15 criaturas de un elemento, tus héroes de ese elemento ganan +5% de daño, luego +5% de vida, y al completar +5% de daño y vida más.'],["The 60 creatures redesigned: bigger, with shiny eyes, colors and details. Each species belongs to an element (Fire: fox, cat, bat · Water: fish, penguin, axolotl · Plant: frog, mushroom, bunny · Earth: turtle, owl, slime).","Home: 4 sanctuaries, one per element. At 5, 10 and 15 creatures of an element, your heroes of that element gain +5% damage, then +5% HP, and +5% more damage and HP when complete."]],
+ ['0.78','',['Gran Chamán: su ulti Gran renacer ahora cura 50% al grupo (antes 35%).'],["Grand Shaman: the Great Rebirth ult now heals the party for 50% (was 35%)."]],
+ ['0.77','',['En Tu grupo, al pasar el mouse sobre un héroe se ve qué hace su ulti en su fase actual.'],["In Your party, hovering over a hero shows what their ult does in their current phase."]],
+ ['0.76','',['Arreglado: al vencer a un jefe el huevo aparecía dos veces en la pantalla de victoria. Siempre fue un solo huevo; ahora se muestra una vez.'],["Fixed: after beating a boss, the egg showed up twice on the victory screen. It was always a single egg; now it shows once."]],
+ ['0.75','',['Al encontrar una runa vuelve a verse en cada héroe cómo quedarían sus stats: vida, ataque/magia, defensa y velocidad, antes → después.'],["When you find a rune, each hero shows again how their stats would end up: HP, attack/magic, defense and speed, before → after."]],
+ ['0.74','',['Las pasivas ya se pueden repetir y se acumulan sin límite: dos Chispas arcanas = +50% de daño mágico, dos Filos = +50% físico, y así con todas (vida, espinas, sanguijuela, cristales, segunda vida, etc.). La carta te dice cuántas llevas.'],["Passives can now repeat and stack without limit: two Arcane Sparks = +50% magic damage, two Edges = +50% physical, and so on with all of them (HP, thorns, leech, crystals, second life, etc.). The card tells you how many you have."]],
+ ['0.73','',['Ultis nuevas de la Hechicera. Base: Detonación (iguala las maldiciones al enemigo con más cargas y, tras canalizar 1 segundo, explotan). Bruja Mayor: Coro de sapos (sapos que no se pueden atacar, escupen y vuelven lentos a los enemigos). Tejedora: Muñeca vudú (muñeca de paja del lado enemigo que provoca; todo lo que recibe lo sufren los demás enemigos).'],["New ults for the Witch. Base: Detonation (matches curses to the most cursed enemy and, after channeling for 1 second, they explode). High Witch: Toad Choir (toads that can't be attacked, spit and slow enemies). Weaver: Voodoo Doll (a straw doll on the enemy side that taunts; everything it takes also hits the other enemies)."]],
+ ['0.72','',['Cada clase tiene una ulti nueva en cada evolución (fase 2 y fase 3). Ejemplos: Maga → Lluvia de meteoros → Supernova; Hechicera → Plaga → Telaraña de maldiciones; Asesina → Danza de sombras → Filo del tiempo. Pasa el mouse por la barra de energía para ver cuál tiene.'],["Each class has a new ult at every evolution (phase 2 and phase 3). Examples: Mage → Meteor Rain → Supernova; Witch → Plague → Web of Curses; Assassin → Shadow Dance → Edge of Time. Hover over the energy bar to see which one it has."]],
+ ['0.71','',['El mapa ahora deja moverlo mucho más allá de los bordes y alejarlo más, para que siempre llegues a la casilla del jefe.','Puedes arrastrar el cuadro de Tu grupo a donde quieras tomándolo del título; se queda donde lo dejes.'],["You can now move the map far beyond its edges and zoom out more, so you can always reach the boss tile.","You can drag the Your party box anywhere by its title; it stays where you leave it."]],
+ ['0.70','',['Caminos como en tu dibujo: de cada casilla salen dos caminos rectos en V hacia adelante, uno a cada lado, y cada uno se vuelve a abrir en dos. Al final se cierran hacia el jefe.'],["Paths like in your drawing: from each tile, two straight paths go forward in a V, one on each side, and each splits in two again. At the end they close in on the boss."]],
+ ['0.69','',['Se quitó la tabla de elementos de arriba del mapa (ya se explica en los cristales).','Tu grupo se ve más transparente sobre el mapa; al pasar el mouse se ve completo.'],["Removed the element table above the map (the crystals already explain it).","Your party is more see-through over the map; hover to see it fully."]],
+ ['0.68','',['El mapa ocupa toda la pantalla; el HUD y Tu grupo flotan encima.','Sin barras de desplazamiento: arrastra para moverte y usa la rueda del mouse para hacer zoom.','Los caminos de luz van en línea recta a la casilla siguiente.'],["The map takes up the whole screen; the HUD and Your party float on top.","No scrollbars: drag to move around and use the mouse wheel to zoom.","Light paths go in a straight line to the next tile."]],
+ ['0.67','',['La telaraña sigue igual, pero los caminos ahora se abren como un cono: desde cada casilla tienes dos opciones justo adelante, una a cada lado, y de cada una salen otras dos.'],["The web is the same, but paths now open like a cone: from each tile you have two options right ahead, one on each side, and two more come out of each."]],
+ ['0.66','',['Botón Reiniciar run en el mapa: vuelves al piso 1 con el mismo campeón (misma clase, elemento y rareza), desde nivel 1 y sin recompensas.','Aura de rareza más grande en Tu grupo.'],["Restart run button on the map: you go back to floor 1 with the same champion (same class, element and rarity), from level 1 and with no rewards.","Bigger rarity aura in Your party."]],
+ ['0.65','',['Nombres genéricos por clase según su rasgo: Maga Sabia, Guerrero Feroz, Arquera Certera… Los legendarios conservan su nombre especial.','En Tu grupo cada héroe brilla con el aura del color de su rareza y la muestra escrita.'],["Generic names per class based on their trait: Wise Mage, Fierce Warrior, Keen Archer… Legendaries keep their special name.","In Your party, each hero glows with the aura of their rarity color and shows it in writing."]],
+ ['0.64','',['Jefes animados: el Dragón aletea (más rápido cuando vuela) y mueve la cola, el Leviatán hace olas, el Mictlán mece su penacho, la Araña mueve las patas.','Ataques en área visibles: aliento de fuego, ola de marea, viento de ánimas, lluvia de lanzas y tormenta de hilos.'],["Animated bosses: the Dragon flaps (faster when flying) and moves its tail, the Leviathan makes waves, Mictlan sways his headdress, the Spider moves her legs.","Visible area attacks: fire breath, tidal wave, wind of souls, rain of spears and thread storm."]],
+ ['0.63','',['Mascotas de las deidades rediseñadas y animadas: el alebrije de Quetzalcóatl ahora es una serpiente emplumada con alas que aletean, el cachorro de Sekhmet trae un disco solar que gira, y la cría de Jörmungandr es una serpiente enroscada con runas que brillan.','El dragón de Ignaris aletea y mueve la cola.'],["Deity pets redesigned and animated: Quetzalcoatl's alebrije is now a feathered serpent with flapping wings, Sekhmet's cub has a spinning solar disc, and Jörmungandr's hatchling is a coiled serpent with glowing runes.","Ignaris' dragon flaps and moves its tail."]],
+ ['0.62','',['Eventos de mundo más frecuentes (neblina, luna de sangre, lluvia de estrellas, eclipse, luna llena) y ahora se ven en el mapa con su propio color.','La Araña susurra más seguido.'],["World events are more frequent (fog, blood moon, starfall, eclipse, full moon) and now show on the map with their own color.","The Spider whispers more often."]],
+ ['0.61','',['Al encontrar un huevo, aparece en la pelea flotando y meciéndose como campana, y luego sale «¡Huevo de … encontrado!».'],["When you find an egg, it appears in the fight floating and swinging like a bell, and then “… egg found!” shows up."]],
+ ['0.60','',['Jefes rediseñados: Rey Goblin, Leviatán, Dragón (ahora sí es dragón), Señor del Mictlán y Araña del Tiempo.','Todos los enemigos y mascotas tienen contorno y luz para verse con más volumen.','El dragón compañero ahora es negro con azul neón, como su huevo.'],["Bosses redesigned: Goblin King, Leviathan, Dragon (an actual dragon now), Lord of Mictlan and Time Spider.","Every enemy and pet has an outline and lighting for more volume.","The companion dragon is now black with neon blue, like its egg."]],
+ ['0.59','',['5 héroes por clase, cada uno con su rasgo (ataque, defensa, velocidad, vida, crítico o ultimate inicial). Te toca uno al azar.','Los ataques mágicos y rayos son del color del elemento del héroe.','Runas con elemento: del mismo elemento que el héroe rinden 50% más; de otro, 25% menos.'],["5 heroes per class, each with their own trait (attack, defense, speed, HP, crit or starting ultimate). You get one at random.","Magic attacks and bolts take the color of the hero's element.","Runes with elements: 50% stronger if they match the hero's element; 25% weaker otherwise."]],
+ ['0.58','',['Las armas ahora son Runas: se graban en un héroe y se acumulan, nunca reemplazan.','4 runas: fuerza, vida, guardia y presteza. La rareza decide cuántas da.','Yunque: afila runas con cristales o forja la runa que quieras.','Se quitó el inventario de armas.'],["Weapons are now Runes: they're engraved on a hero and stack, they never replace.","4 runes: strength, life, guard and haste. Rarity decides how many you get.","Anvil: sharpen runes with crystals or forge the rune you want.","Removed the weapon inventory."]],
+ ['0.57','',['Hogar: el oro y los cristales que te sobran de cada expedición se guardan aquí.','Construcciones permanentes: Despensa, Cofre del tesoro, Forja ancestral, Altar de cristales, Campo de entrenamiento e Incubadora.','Se quitó el Contrato élfico: ya no hacía falta.'],["Home: leftover gold and crystals from each expedition are stored here.","Permanent buildings: Pantry, Treasure Chest, Ancestral Forge, Crystal Altar, Training Grounds and Incubator.","Removed the Elven Contract: it was no longer needed."]],
+ ['0.56','',['Lore: la Araña empieza a hablarte mientras avanzas; sus mensajes se vuelven más raros cerca del Nexo.','La voz: a veces te dice por dónde ir (casilla con un ojo). Seguirla o ignorarla cambia lo que encuentras, y lo que te dice la Araña al final.'],["Lore: the Spider starts talking to you as you advance; her messages get stranger near the Nexus.","The voice: sometimes it tells you where to go (tile with an eye). Following or ignoring it changes what you find, and what the Spider tells you at the end."]],
+ ['0.55','',['Cada combate puede soltar un huevo: 5% normal, 15% miniboss, 40% jefe.','La colección de la Bitácora ahora es de Mascotas (60) en vez de Héroes.'],["Any fight can drop an egg: 5% normal, 15% miniboss, 40% boss.","The Logbook collection is now about Pets (60) instead of Heroes."]],
+ ['0.54','',['Nuevo: notas del parche en el menú principal.','Número de versión en la esquina de la pantalla.'],["New: patch notes in the main menu.","Version number in the corner of the screen."]],
+ ['0.53','',['Mapa: las casillas vuelven a mostrar su ícono y ya no brillan; el brillo va en el camino que lleva a ellas.','Textos de Chamán y Asesina actualizados.'],["Map: tiles show their icon again and no longer glow; the glow is on the path leading to them.","Shaman and Assassin texts updated."]],
+ ['0.52','',['Un solo modelo por clase. Al empezar solo eliges clase: el elemento y la rareza salen al azar.','Los reclutas también salen con clase, elemento, rareza y nombre al azar.'],["A single model per class. At the start you only choose a class: element and rarity are random.","Recruits also come with random class, element, rarity and name."]],
+ ['0.51','',['Telaraña alineada: cada casilla queda en un cruce y los caminos siguen los hilos.','Camino de luz: dorado lo recorrido, cian lo que puedes tomar.'],["Aligned web: every tile sits on a crossing and paths follow the threads.","Light path: gold for what you've walked, cyan for what you can take."]],
+ ['0.50','',['Jefes: el ataque a todo el grupo llega al turno 3 con aviso y pega menos.','Los jefes actúan dos veces por turno hasta el mundo 3.'],["Bosses: the party-wide attack arrives on turn 3 with a warning and hits softer.","Bosses act twice per turn only from world 3 on."]],
+ ['0.49','',['Looks nuevos de evolución para Hechicera, Bardo, Chamán, Maga y Asesina.'],["New evolution looks for Witch, Bard, Shaman, Mage and Assassin."]],
+ ['0.48','',['Telaraña de 13 pisos.','Los enemigos muestran su nivel (Nv).','Asesina: ejecución inteligente, remate con crítico y clon de sombra.'],["13-floor web.","Enemies show their level (Lv).","Assassin: smart execution, crit finisher and shadow clone."]],
+ ['0.47','',['Cada clase con evolución única: look y forma de atacar.','Chamán: cura a quien esté bajo 50%; si no, ataca.'],["Each class with a unique evolution: look and way of attacking.","Shaman: heals anyone below 50%; otherwise, attacks."]],
+ ['0.46','',['Archimaga: Rayo arcano. Tejedora Arcana: Punto cero, la chispa que explota.','Primer sonido del juego.'],["Archmage: Arcane Bolt. Arcane Weaver: Ground Zero, the exploding spark.","The game's first sound."]],
+ ['0.45','',['El mapa ya no repite casillas especiales seguidas.','Poderes ahora se llaman Pasivas. Nueva pasiva: Buscacristales.','Ícono de Maga: sombrero de mago.'],["The map no longer repeats special tiles in a row.","Powers are now called Passives. New passive: Crystal Seeker.","Mage icon: a wizard hat."]],
+ ['0.44','',['Fusión de héroes del mismo rol, con 3 etapas de evolución por clase.'],["Fusion of heroes of the same role, with 3 evolution stages per class."]],
+ ['0.43','',['Cristales por elemento y casilla de Yunque: templar y forjar armas, hasta la legendaria.'],["Crystals by element and Anvil tile: temper and forge weapons, up to legendary."]],
+ ['0.42','',['Balance: Señor del Mictlán y Leviatán menos letales.','Rey Goblin ahora lanza andanadas de lanzas en vez de invocar.'],["Balance: Lord of Mictlan and Leviathan less lethal.","The Goblin King now launches spear volleys instead of summoning."]],
+ ['0.40','',['El juego se llama Time Weaver y ya está en GitHub para jugar con amigos.'],["The game is called Time Weaver and is now on GitHub to play with friends."]]];
+function vNotas(){return`<div class="bh"><h2>Notas del parche</h2><button class="ghost sm" data-act="home">Volver</button></div><p class="mut">Versión actual: v${VER}</p>${NOTAS.map(([v,t,le,ln],i)=>{const l=LANG==='en'&&ln?ln:le;return`<section class="pnote ${i?'':'cur'}"><h3>v${v}${i?'':' · <span class="evt">actual</span>'}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></section>`}).join('')}`}
 function vMascota(){return`<div class="bh"><h2>Tu compañero</h2><button class="ghost sm" data-act="home">Volver</button></div>${vPet()}`}
 function vPet(){const st=petStage(),nx=STG[st+1],d=DEI[meta.deity];return`<section class="petcard" style="--dc:${d.c}"><span class="petspr bob">${petSVG()}</span><div><h3>${petName()} · ${STG[st].n}</h3><div class="pname"><label for="petn">Nombre</label><input id="petn" maxlength="14" value="${petName()}" autocomplete="off"><button class="ghost sm" data-act="petname">Guardar</button></div><div class="pname"><label for="pname2">Tu nombre</label><input id="pname2" maxlength="16" value="${esc(meta.name||'Aventurero')}" autocomplete="off"><button class="ghost sm" data-act="rename">Guardar</button></div><p class="mut">Regalo de ${d.n}, ${d.t.toLowerCase()}. Crece con cada expedición.</p>${nx?`<span class="st" style="--c:${d.c}"><em>XP</em><i><b style="width:${100*(meta.pet.xp-STG[st].xp)/(nx.xp-STG[st].xp)}%"></b></i><strong>${meta.pet.xp}</strong></span><small class="mut">Siguiente etapa: ${nx.n.toLowerCase()} a ${nx.xp} XP</small>`:'<small class="mut">Etapa máxima</small>'}
-<p class="tags"><span class="chip">${st>0?`+${2*st}% daño y vida · +${st}% armas míticas`:'Aún no da bonus: nace al llegar a 40 XP, lo que dan 4 mundos recorridos, aunque sea en varias partidas. Cada grieta en el huevo es una señal de que falta menos'}</span><span class="chip">Pacto: ${d.bon}</span><span class="chip">Precio: ${d.cost}</span></p></div></section>`}
+<p class="tags"><span class="chip">${st>0?`+${2*st}% daño y vida · +${st}% runas míticas`:'Aún no da bonus: nace al llegar a 40 XP, lo que dan 4 mundos recorridos, aunque sea en varias partidas. Cada grieta en el huevo es una señal de que falta menos'}</span><span class="chip">Pacto: ${d.bon}</span><span class="chip">Precio: ${d.cost}</span></p></div></section>`}
 function vDeity(){return`<div class="ov"><div class="box" role="dialog" aria-label="Elige tu deidad"><h2>¿A qué deidad le juras lealtad?</h2><p>Solo eliges una vez. Te dará una bendición con un precio, y una cría de su linaje que crecerá contigo.</p><label class="pname">Tu nombre <input id="pname" maxlength="16" value="${esc(meta.name||cur||'Aventurero')}" autocomplete="off"></label><div class="cards">${Object.entries(DEI).map(([k,d])=>`<button class="card" data-act="deity:${k}" style="border-color:${d.c}"><span class="deg">${ART.egg(d.pet,EGG[d.pet][0],EGG[d.pet][1])}</span><b style="color:${d.c}">${d.n}</b><span>${d.t}</span><span>Bendición: ${d.bon}</span><span class="mut">Precio: ${d.cost}</span><span>Te entrega: ${d.egg}</span></button>`).join('')}</div></div></div>`}
 function vPick(){const ro=S.pickRole;
  if(!ro)return`<section><h2>Elige rol</h2><p class="mut">Con quién empiezas tu aventura. Su elemento y su rareza salen al azar. A los demás los reclutas en el camino.</p><div class="roles">${['Guerrero','Tanque','Maga','Arquera','Chamán','Asesina','Bardo','Hechicera'].map(k=>`<button class="role" data-act="prole:${k}" style="--c:${RI[k][0]}"><span class="rfig">${ART.hero(k,['fuego','tierra','agua','planta','agua','fuego','tierra','planta'][['Guerrero','Tanque','Maga','Arquera','Chamán','Asesina','Bardo','Hechicera'].indexOf(k)],0)}</span><b>${ri(k)}${k}</b><small>${ROLE[k]}</small></button>`).join('')}</div><div class="acts"><button class="ghost" data-act="home">Volver</button></div></section>`;
@@ -1575,7 +2503,7 @@ function vMap(){const r=S.run,re=r.pending?[]:reach(),SZ=2000,P=160,C=SZ/2+P,R0=
   const hid=fog&&can&&a.t!=='boss';nodes+=vis(a)?`<button class="node ${cls} ${hid?'fogn':''} ${can&&a.id===r.wh?'whs':''}" style="left:${p.x}px;top:${p.y}px;--c:${hid?'#c9d0ff':NT[a.t].c}" data-act="node:${a.id}" ${can?'':'tabindex="-1"'} aria-label="${hid?'Casilla oculta':NT[a.t].n}">${hid?icon('misterio'):icon(a.t)}${can?`<span>${hid?'¿?':NT[a.t].n}</span>`:''}${!hid&&(a.t==='mini'||a.t==='boss')?`<i class="nel">${eb(EN[a.t==='mini'?mk(a):W[wk()].boss].e)}</i>`:''}</button>`:`<span class="knot" style="left:${p.x}px;top:${p.y}px"></span>`}));
  const whT=r.wh&&re.includes(r.wh)?(()=>{const xs=re.map(id=>pos(nodeOf(id)).x),x=pos(nodeOf(r.wh)).x,mx=Math.max(...xs),mn=Math.min(...xs);return x===mx?'la derecha':x===mn?'la izquierda':'el camino del centro'})():'';
  return`${r.lore?`<p class="lore">${r.lore}</p>`:''}${whT?`<p class="lore ente">Una voz sin cuerpo te susurra: «ve por ${whT}». ¿La sigues o la ignoras?</p>`:''}${r.ev&&MEV[r.ev]?`<p class="fogmsg evb" style="--c:${MEV[r.ev].c}"><span class="evi ${r.ev}"></span><span><b>${MEV[r.ev].n}:</b> ${MEV[r.ev].d}</span></p>`:''}<div class="mapbox" id="mapbox"><div class="map web ${fog?'fog':''} ${r.ev?'ev-'+r.ev:''}" style="width:${SZ+2*P}px;height:${SZ+2*P}px;zoom:${mapZ()}"><svg viewBox="0 0 ${SZ+2*P} ${SZ+2*P}" aria-hidden="true">${web}${lines}${hot}</svg><span class="core ${r.at?'':'here'}">${ART.ui('reloj')}</span>${nodes}</div></div>`}
-function vParty(){const r=S.run;return`<aside class="panel ${S.po?'open':''}"><h3 data-act="pnl">Tu grupo <small class="mut">${r.party.length}/4</small></h3>${r.party.map((u,i)=>{const h=HER[u.id],m=mhp(u);return`<div class="pc rar${u.rar||0}" style="--rc:${RR[u.rar||0].c}" draggable="true" data-pi="${i}"><span class="ord"><button class="ob" data-act="pup:${i}" aria-label="Subir" ${i?'':'disabled'}>▲</button><button class="ob" data-act="pdn:${i}" aria-label="Bajar" ${i<r.party.length-1?'':'disabled'}>▼</button></span><span class="mini">${heroLook(u)}</span><div style="flex:1"><b>${ri(h.role)} ${eb(hel(u))} ${nm(u)} <small style="display:inline">nv ${u.lvl}</small></b><small class="rtg" style="color:${RR[u.rar||0].c}">${RR[u.rar||0].k}</small><span class="hpb"><i style="width:${100*u.hp/m}%"></i></span><small>${u.hp}/${m} vida · ${h.t==='fis'?'ATK':'MAG'} ${hatk(u)} · DEF ${hdef(u)} · SPD ${hspd(u)}</small><small>${u.ev?`<span class="evt">${evN(u)}</span>`:h.role} · ${ruTxt(u)}</small>${tr(u)?`<small class="trait">Rasgo: ${TRD[tr(u)]}</small>`:''}<small class="ultx"><b>Ulti · ${ultOf(u)[0]}</b>${ultOf(u)[1]}</small></div></div>`}).join('')}
+function vParty(){const r=S.run;return`<aside class="panel"><h3>Tu grupo <small class="mut">${r.party.length}/4</small></h3>${r.party.map((u,i)=>{const h=HER[u.id],m=mhp(u);return`<div class="pc rar${u.rar||0}" style="--rc:${RR[u.rar||0].c}" draggable="true" data-pi="${i}"><span class="ord"><button class="ob" data-act="pup:${i}" aria-label="Subir" ${i?'':'disabled'}>▲</button><button class="ob" data-act="pdn:${i}" aria-label="Bajar" ${i<r.party.length-1?'':'disabled'}>▼</button></span><span class="mini">${heroLook(u)}</span><div style="flex:1"><b>${ri(h.role)} ${eb(hel(u))} ${nm(u)} <small style="display:inline">nv ${u.lvl}</small></b><small class="rtg" style="color:${RR[u.rar||0].c}">${RR[u.rar||0].k}</small><span class="hpb"><i style="width:${100*u.hp/m}%"></i></span><small>${u.hp}/${m} vida · ${h.t==='fis'?'ATK':'MAG'} ${hatk(u)} · DEF ${hdef(u)} · SPD ${hspd(u)}</small><small>${u.ev?`<span class="evt">${evN(u)}</span>`:h.role} · ${ruTxt(u)}</small>${tr(u)?`<small class="trait">Rasgo: ${TRD[tr(u)]}</small>`:''}<small class="ultx"><b>Ulti · ${ultOf(u)[0]}</b>${ultOf(u)[1]}</small></div></div>`}).join('')}
 ${(r.pas||[]).length?`<h3>Pasivas grupales</h3><div>${[...new Set(r.pas)].map(k=>`<span class="chip on" title="${PAS[k].d}">${ART.ui(k)}${PAS[k].n}${pas(k)>1?' x'+pas(k):''}</span>`).join('')}</div>`:''}<h3>Pasivas</h3><div>${r.powers.length?[...new Set(r.powers)].map(k=>`<span class="chip" title="${POW[k].d}">${ART.ui(k)}${POW[k].n}${has(k)>1?' x'+has(k):''}</span>`).join(''):'<p class="mut">Ninguno aún.</p>'}</div>${synRow()}</aside>`}
 function foeH(e,j){const c=S.run.combat,b=EN[e.k],kn=(meta.book.en[e.k]||{}).kills>0;return`<button class="u foe ${e.sn?'':(e.sn=1,'nw')} ${b.boss>1?'huge':b.boss?'big':''} ${b.fly||e.air?'fly':''} ${e.hp<=0?'dead':''} ${e.sm?'sm':''} ${e.cur?'cursed':''} ${c.focus===j?'sel':''}" id="e${j}" data-k="${e.k}" data-act="target:${j}" aria-label="Objetivo: ${e.nm||b.n}"><span class="sts"></span><span class="spr bob" style="animation-delay:${-j*.8}s">${foeSVG(e.k)}</span><span class="hpb"><i style="width:${100*e.hp/e.mhp}%"></i></span><b>${eb(e.e||b.e)}${e.nm||b.n} <span class="flv">Nv ${e.lv||1}</span></b><small>${kn?weakTxt(b.w):'Debilidad: ?'}</small></button>`}
 const lossBar=()=>{const b=$('#spd');if(b){b.outerHTML='<button class="btn" data-act="lostend">Ver resultados</button>'}const sc=$('#scene');if(sc&&!sc.querySelector('.lostban')){const d=document.createElement('div');d.className='lostban';d.textContent='Derrota';sc.appendChild(d)}};
@@ -1635,11 +2563,14 @@ function vBook(){const t=S.book,b=meta.book;let it=[];
 function vEnd(){const e=S.end;return`<section class="end"><h2>Tu aventura termina aquí</h2><p>Llegaste a la fase ${e.fase||1}, con ${e.l} pisos recorridos.</p>
 <div class="stats"><div><b>${e.l}</b><span>pisos</span></div><div><b>${e.kills}</b><span>enemigos</span></div><div><b>${e.gold}</b><span>oro</span></div><div class="hl"><b>+${e.f}</b><span>fama</span></div></div>${e.rec?`<p class="evt">${e.rec===1?'¡Nuevo récord! ':''}Quedaste en el puesto #${e.rec} de los récords con ${e.f} puntos. <button class="ghost sm" data-act="go:score">Ver récords</button></p>`:''}<p class="mut">Al hogar se van <b class="gold">${e.gold} de oro</b> y <b style="color:#00e5ff">${e.bc||0} cristales</b> para construir mejoras.</p>${meta.pet?`<div class="petend"><span class="petspr bob">${petSVG()}</span><p>${e.grow?`<b>¡${petName()} ${e.grow===1?'nació':'creció'}!</b> Ahora es ${STG[e.grow].n.toLowerCase()}.`:`${petName()} ganó ${e.l} de experiencia.`}</p></div>`:''}<div class="acts"><button class="btn" data-act="home">Volver a casa</button></div></section>`}
 const power=()=>Math.round(S.run.party.reduce((a,u)=>a+hatk(u)*2+mhp(u)/4+hdef(u)*2+hspd(u),0));
-function hud(){const r=S.run,l=r.at?nodeOf(r.at).l+1:0,d=meta.deity&&DEI[meta.deity];return`<div class="hudbar" style="--dc:${d?d.c:'#00e5ff'}">${meta.pet?`<span class="hpet" title="${petName()} · ${STG[petStage()].n}">${petSVG()}</span>`:''}<div class="hn"><b>${esc(meta.name||'Aventurero')}</b><small>${d?'Bajo '+d.n:''}${meta.pet?' · '+petName()+' ('+STG[petStage()].n.toLowerCase()+')':''}</small></div>
+/* En el mapa todo el HUD vive dentro de una burbuja: un toque lo abre, otro lo cierra */
+const hudSig=()=>{const r=S.run;return r?[r.lore,r.wh,r.ev,r.fog?1:''].map(x=>x||'').join('|'):''};
+const hudTog=()=>{S.hud=!S.hud;const c=document.body.classList,b=$('.hbub');clearTimeout(hudTog.t);c.remove('hudcl','hudan');if(S.hud){S.hudSeen=hudSig();c.add('hudon','hudan');placePanel();hudTog.t=setTimeout(()=>c.remove('hudan'),420)}else{c.add('hudcl');hudTog.t=setTimeout(()=>c.remove('hudon','hudcl'),RM?0:170)}if(b){b.setAttribute('aria-expanded',!!S.hud);b.classList.remove('new')}};
+function hud(){const r=S.run,l=r.at?nodeOf(r.at).l+1:0,d=meta.deity&&DEI[meta.deity],mp=S.screen==='map',sg=hudSig();if(mp&&S.hud)S.hudSeen=sg;return`${mp?`<button class="hbub ${!S.hud&&/[^|]/.test(sg)&&sg!==S.hudSeen?'new':''}" style="--dc:${d?d.c:'#00e5ff'}" data-act="hudt" aria-expanded="${!!S.hud}" aria-label="Abrir o cerrar el HUD">${meta.pet?petSVG():ART.ui('reloj')}<i class="hbx" aria-hidden="true"></i></button>`:''}<div class="hudbar" style="--dc:${d?d.c:'#00e5ff'}">${!mp&&meta.pet?`<span class="hpet" title="${petName()} · ${STG[petStage()].n}">${petSVG()}</span>`:''}<div class="hn"><b>${esc(meta.name||'Aventurero')}</b><small>${d?'Bajo '+d.n:''}${meta.pet?' · '+petName()+' ('+STG[petStage()].n.toLowerCase()+')':''}</small></div>
 <div class="hs"><small>Fase ${fz()}</small><b>${W[wk()].n}</b><small>Mundo ${r.wi+1}/4 · piso ${l}/${NL}</small></div><div class="hs"><small>Poder</small><b class="pw">${power()}</b></div><div class="hs"><small>Oro</small><b class="gold">${r.gold}</b></div><div class="hs" title="Cristales por elemento. Se usan en el yunque."><small>Cristales</small><b class="crh">${crTxt()}</b></div><button class="ghost sm" data-act="book">Bitácora</button>${S.screen==='map'?`<button class="ghost sm" data-act="home">Sala</button><button class="ghost sm" data-act="rst" title="Empezar una expedición nueva">Reiniciar run</button>`:''}</div>`}
 
 const centerMap=()=>{const mb=$('#mapbox');if(!mb||S.screen!=='map')return;const L=[mb.querySelector('.node.here')||mb.querySelector('.core'),...mb.querySelectorAll('.node.can')].filter(Boolean).map(x=>x.getBoundingClientRect());if(!L.length)return;let l=0,r=innerWidth,t=0,b=innerHeight;const h=document.querySelector('.mapwrap .hint')||document.querySelector('.hudbar'),pn=document.querySelector('body.mapfull .panel');if(h)t=Math.max(0,Math.min(b*.5,h.getBoundingClientRect().bottom));if(pn){const q=pn.getBoundingClientRect();if(q.width>r*.6)b=Math.max(b*.55,q.top);else if(q.left>r*.55)r=q.left;else if(q.right<r*.45)l=q.right}const x0=Math.min(...L.map(q=>q.left)),x1=Math.max(...L.map(q=>q.right)),y0=Math.min(...L.map(q=>q.top)),y1=Math.max(...L.map(q=>q.bottom));mb.scrollLeft+=(x0+x1)/2-(l+r)/2;mb.scrollTop+=(y0+y1)/2-(t+b)/2};
-function render(){{const v=document.getElementById('ver');if(v)v.textContent='Time Weaver v'+VER}saveRun();queueMicrotask(()=>{document.body.classList.toggle('mapfull',S.screen==='map'&&!!S.run&&!S.run.combat);placePanel();centerMap()});const sc=S.screen;let h='';
+function render(){{const v=document.getElementById('ver');if(v){v.textContent='Time Weaver v'+VER;v.setAttribute('aria-label','Versión del juego')}}saveRun();queueMicrotask(()=>{const c=document.body.classList;c.toggle('mapfull',S.screen==='map'&&!!S.run&&!S.run.combat);c.toggle('hudon',!!S.hud);c.remove('hudcl');placePanel();centerMap()});const sc=S.screen;let h='';
  if(!cur||sc==='perfil'){S.screen='perfil';h=vPerfil()}else if(sc==='home')h=vHome();else if(sc==='hogar')h=vHogar();else if(sc==='mascota')h=vMascota();else if(sc==='notas')h=vNotas();else if(sc==='score')h=vScore();else if(sc==='pick')h=vPick();else if(sc==='end')h=vEnd();
  else if(sc==='combat'&&S.run&&S.run.combat)h=vCombat();
  else if(S.run){S.screen='map';h=`<section class="mapwrap"><div><p class="hint">${S.run.at?'Elige tu siguiente camino.':'Elige por dónde empezar.'} Cada ícono te dice a qué vas.</p>${vMap()}</div>${vParty()}</section><div class="zhint">Rueda del mouse: zoom · Arrastra: mover</div>`;if(S.run.pending)h+=`<div class="ov"><div class="box" role="dialog">${picOf(S.run.pending)}${vPending()}</div></div>`}
@@ -1649,7 +2580,7 @@ function render(){{const v=document.getElementById('ver');if(v)v.textContent='Ti
  else if(S.q)h+=`<div class="ov"><div class="box" role="dialog"><h2>¿Abandonar la expedición?</h2><p>La partida termina aquí. Te quedas con la fama de lo que llevas.</p><div class="acts"><button class="btn" data-act="qyes">Abandonar</button><button class="ghost" data-act="qno">Seguir jugando</button></div></div></div>`;
  if(S.invOpen&&S.run&&S.screen==='map'&&!S.run.pending)h+=vInv();else S.invOpen=0;
  if(S.book)h+=vBook();
- $('#app').innerHTML=h;setBg();{const pb=$('#pbtn');if(pb){pb.textContent=cur?'Perfil: '+cur:'Perfil';pb.style.display=S.screen==='combat'?'none':''}}$('#hud').innerHTML='';$('#hudbar').innerHTML=S.run&&(S.screen==='map'||S.screen==='combat')?hud():'';
+ $('#app').innerHTML=h;setBg();{const pb=$('#pbtn');if(pb){pb.textContent=cur?'Perfil: '+cur:'Perfil';pb.style.display=S.screen==='combat'?'none':''}const lb=$('#lbtn');if(lb)lb.style.display=S.screen==='combat'?'none':''}$('#hud').innerHTML='';$('#hudbar').innerHTML=S.run&&(S.screen==='map'||S.screen==='combat')?hud():'';
 }
 
 let bgK='';
@@ -1658,8 +2589,8 @@ const setBg=()=>{const sc=S.screen||'';if(document.body.dataset.sc!==sc){documen
 const NORM=()=>Object.keys(W).filter(k=>k!=='nexo');
 const toFork=nf=>{const r=S.run;r.pending={kind:'fork',nf,opts:nf?shuffle(NORM()).slice(0,2):r.route.length>=3?['nexo']:shuffle(NORM().filter(k=>!r.route.includes(k))).slice(0,2)}};
 const mapZ=()=>{if(S.mz==null)S.mz=.75;return S.mz};
-const placePanel=()=>{const pn=document.querySelector('body.mapfull .panel');if(!pn)return;let pp=null;try{pp=JSON.parse(localStorage.getItem('tw_pp')||'null')}catch(_){}if(!pp)return;const x=Math.max(0,Math.min(innerWidth-80,pp.x)),y=Math.max(0,Math.min(innerHeight-40,pp.y));pn.classList.add('moved');pn.style.left=x+'px';pn.style.top=y+'px';pn.style.width=pp.w+'px'};
-{let pd=null;document.addEventListener('pointerdown',e=>{const h=e.target.closest&&e.target.closest('body.mapfull .panel>h3:first-child');if(!h||e.button!==0)return;const pn=h.closest('.panel'),b=pn.getBoundingClientRect();pd={pn,dx:e.clientX-b.left,dy:e.clientY-b.top,w:b.width};pn.classList.add('moved');pn.style.width=b.width+'px';pn.style.left=b.left+'px';pn.style.top=b.top+'px';e.preventDefault()});document.addEventListener('pointermove',e=>{if(!pd)return;const x=Math.max(0,Math.min(innerWidth-80,e.clientX-pd.dx)),y=Math.max(0,Math.min(innerHeight-40,e.clientY-pd.dy));pd.pn.style.left=x+'px';pd.pn.style.top=y+'px';pd.x=x;pd.y=y});document.addEventListener('pointerup',()=>{if(pd&&pd.x!=null)try{localStorage.setItem('tw_pp',JSON.stringify({x:pd.x,y:pd.y,w:pd.w}))}catch(_){}pd=null})}
+const placePanel=()=>{const pn=document.querySelector('body.mapfull .panel');if(!pn||!S.hud)return;const fit=()=>{pn.style.maxHeight=Math.max(120,innerHeight-pn.getBoundingClientRect().top-30)+'px'};fit();if(innerWidth<=820)return;let pp=null;try{pp=JSON.parse(localStorage.getItem('tw_pp')||'null')}catch(_){}if(!pp)return;const x=Math.max(0,Math.min(innerWidth-80,pp.x)),y=Math.max(0,Math.min(innerHeight-40,pp.y));pn.classList.add('moved');pn.style.left=x+'px';pn.style.top=y+'px';pn.style.width=pp.w+'px';fit()};
+{let pd=null;document.addEventListener('pointerdown',e=>{const h=e.target.closest&&e.target.closest('body.mapfull .panel>h3:first-child');if(!h||e.button!==0||innerWidth<=820)return;const pn=h.closest('.panel'),b=pn.getBoundingClientRect();pd={pn,dx:e.clientX-b.left,dy:e.clientY-b.top,w:b.width};pn.classList.add('moved');pn.style.width=b.width+'px';pn.style.left=b.left+'px';pn.style.top=b.top+'px';e.preventDefault()});document.addEventListener('pointermove',e=>{if(!pd)return;const x=Math.max(0,Math.min(innerWidth-80,e.clientX-pd.dx)),y=Math.max(0,Math.min(innerHeight-40,e.clientY-pd.dy));pd.pn.style.left=x+'px';pd.pn.style.top=y+'px';pd.x=x;pd.y=y});document.addEventListener('pointerup',()=>{if(pd&&pd.x!=null)try{localStorage.setItem('tw_pp',JSON.stringify({x:pd.x,y:pd.y,w:pd.w}))}catch(_){}pd=null})}
 document.addEventListener('wheel',e=>{const mb=e.target.closest('#mapbox');if(!mb)return;e.preventDefault();const m=mb.querySelector('.map');if(!m)return;const z0=mapZ(),z=Math.max(.15,Math.min(1.6,z0*Math.exp(-e.deltaY*.0015)));if(z===z0)return;const r0=m.getBoundingClientRect(),mx=(e.clientX-r0.left)/(r0.width/m.offsetWidth),my=(e.clientY-r0.top)/(r0.height/m.offsetHeight);S.mz=z;m.style.zoom=z;const r1=m.getBoundingClientRect(),k=r1.width/m.offsetWidth;mb.scrollLeft+=r1.left+mx*k-e.clientX;mb.scrollTop+=r1.top+my*k-e.clientY},{passive:false});
 {let drag=null,moved=false;
  document.addEventListener('pointerdown',e=>{const mb=e.target.closest('#mapbox');if(!mb||e.pointerType!=='mouse'||e.button!==0)return;drag={mb,x:e.clientX,y:e.clientY,l:mb.scrollLeft,t:mb.scrollTop};moved=false});
@@ -1679,7 +2610,8 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if
  case 'onlogin':{const c=(($('#onc')||{}).value||'').trim();if(c.length<6){S.onMsg='Escribe tu código completo.';break}return claimOn(($('#onn')||{}).value,c)}
  case 'oncode':S.onShow=!S.onShow;break;
  case 'new':S.screen='pick';S.pickRole=null;break;
- case 'pnl':if(innerWidth>820)return;S.po=!S.po;{const pn=$('.panel');if(pn)pn.classList.toggle('open',!!S.po)}return;
+ case 'hudt':return hudTog();
+ case 'lang':return setLang(LANG==='en'?'es':'en');
  case 'home':S.screen='home';S.end=null;break;
  case 'pas':{if(v){r.pas=r.pas||[];r.pas.push(v)}toFork(p.nf);break}
  case 'bw':r.pending={kind:'arma',ru:(p.wr||[])[+v]||mkRune(p.ws[+v]),next:1,nf:p.nf};break;
